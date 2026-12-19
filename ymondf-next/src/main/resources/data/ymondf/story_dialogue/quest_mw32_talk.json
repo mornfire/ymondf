@@ -1,0 +1,42 @@
+{
+ "id": "quest_mw32_talk",
+ "start": "n1",
+ "nodes": {
+  "n1": {
+   "id": "n1",
+   "text": "「它记得所有从它身上走过去的东西」，你怎么看？",
+   "next": "n2",
+   "voice": "ymondf:voice/quest_mw32_talk_01"
+  },
+  "n2": {
+   "id": "n2",
+   "text": "走过去，不是路过，是穿过。",
+   "next": "n3",
+   "voice": "ymondf:voice/quest_mw32_talk_02"
+  },
+  "n3": {
+   "id": "n3",
+   "text": "所以那七个人穿过它一次。",
+   "next": "n4",
+   "voice": "ymondf:voice/quest_mw32_talk_03"
+  },
+  "n4": {
+   "id": "n4",
+   "text": "所以它记得他们。",
+   "next": "n5",
+   "voice": "ymondf:voice/quest_mw32_talk_04"
+  },
+  "n5": {
+   "id": "n5",
+   "text": "那我走进去，它也会记得我。",
+   "next": "n6",
+   "voice": "ymondf:voice/quest_mw32_talk_05"
+  },
+  "n6": {
+   "id": "n6",
+   "text": "那你最好不要留。但你要走完。",
+   "next": null,
+   "voice": "ymondf:voice/quest_mw32_talk_06"
+  }
+ }
+}

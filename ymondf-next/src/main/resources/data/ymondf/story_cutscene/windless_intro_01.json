@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3738,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "月神倒下之后，第一种声音不是风，是你自己的呼吸。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_01"
+  },
+  {
+   "time": 199,
+   "text": "三份报告交上去了，档案里多了一页空白。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_02"
+  },
+  {
+   "time": 375,
+   "text": "那一页最后一栏写着：第二处核对地点，未填。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_03"
+  },
+  {
+   "time": 574,
+   "text": "所以这一趟不为别的，只是把那两个空格填上。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_04"
+  },
+  {
+   "time": 734,
+   "text": "纸上写着东南方向，峡谷底，十四根石柱。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_05"
+  },
+  {
+   "time": 891,
+   "text": "出发前我把能带的都带上了：一卷绳、三块干粮、一柄不会生锈的短刀。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_06"
+  },
+  {
+   "time": 1147,
+   "text": "同行的人问我要不要多带一条命。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_07"
+  },
+  {
+   "time": 1288,
+   "text": "我说不用，风不杀人，它只让人走不动。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_08"
+  },
+  {
+   "time": 1471,
+   "text": "第二天进了峡谷，口子很窄，只容一个人侧身过去。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_09"
+  },
+  {
+   "time": 1644,
+   "text": "进去了才发现，里面比外面安静，安静得像被人按住了。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_10"
+  },
+  {
+   "time": 1859,
+   "text": "十四根石柱立在谷底，间距一样，像有人量过。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_11"
+  },
+  {
+   "time": 2109,
+   "text": "每根柱子上都有刻痕，深浅一致，方向朝着谷口。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_12"
+  },
+  {
+   "time": 2298,
+   "text": "我数了两遍，是十四根，不多不少。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_13"
+  },
+  {
+   "time": 2468,
+   "text": "柱子之间没有脚印，但地上有被风扫过的纹路。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_14"
+  },
+  {
+   "time": 2632,
+   "text": "纹路从中心向外，一轮一轮，像水波停在石头里。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_15"
+  },
+  {
+   "time": 2840,
+   "text": "我在第一根柱子前站住，先把名字念了一遍。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_16"
+  },
+  {
+   "time": 2997,
+   "text": "念名字是旧规矩，说给这片地方听，告诉它来的是谁。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_17"
+  },
+  {
+   "time": 3173,
+   "text": "念完没有回应，只有风压把衣角往谷口的方向扯。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_18"
+  },
+  {
+   "time": 3346,
+   "text": "衣角先动，人后动。纸上写的就是这句。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_19"
+  },
+  {
+   "time": 3519,
+   "text": "我把干粮放在柱底，知道这一趟大概吃不上。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_01_20"
+  }
+ ]
+}

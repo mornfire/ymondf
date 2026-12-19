@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3377,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "第三根柱子下面有块石头，形状不对。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_01"
+  },
+  {
+   "time": 154,
+   "text": "翻过来，背面磨得平，上面有字，用的是旧体。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_02"
+  },
+  {
+   "time": 362,
+   "text": "字迹很浅，得把脸贴过去才看得清。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_03"
+  },
+  {
+   "time": 522,
+   "text": "写的是：风有重量，只是平时不落在人身上。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_04"
+  },
+  {
+   "time": 692,
+   "text": "第二行：它记得所有从它身上走过去的东西。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_05"
+  },
+  {
+   "time": 884,
+   "text": "第三行只写了一半，后面被磨掉了。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_06"
+  },
+  {
+   "time": 1070,
+   "text": "我把石头收进袋子，没有继续猜。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_07"
+  },
+  {
+   "time": 1250,
+   "text": "再往里走，谷底开始往下陷，坡很缓，走起来像被推。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_08"
+  },
+  {
+   "time": 1449,
+   "text": "走一百步，回头看一眼谷口，谷口比刚才窄了。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_09"
+  },
+  {
+   "time": 1622,
+   "text": "不是路变了，是风把沙子堆在了两侧。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_10"
+  },
+  {
+   "time": 1766,
+   "text": "沙堆得很整齐，像有人在给路加框。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_11"
+  },
+  {
+   "time": 1907,
+   "text": "第五根柱子旁边，我第一次听见声音。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_12"
+  },
+  {
+   "time": 2035,
+   "text": "不是呼啸，是细碎的、连续的、像纸被快速翻动。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_13"
+  },
+  {
+   "time": 2205,
+   "text": "声音从柱子背面来，柱子背面什么也没有。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_14"
+  },
+  {
+   "time": 2407,
+   "text": "我把手贴上去，柱子是凉的，比石头该有的温度低。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_15"
+  },
+  {
+   "time": 2612,
+   "text": "低得像是刚从很深的地方被拽上来。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_16"
+  },
+  {
+   "time": 2731,
+   "text": "纸上的记录里提过这个：它在凝聚时才有形状。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_17"
+  },
+  {
+   "time": 2911,
+   "text": "凝聚之前，它只是一片压在谷底的气。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_18"
+  },
+  {
+   "time": 3068,
+   "text": "我把刀从鞘里抽出来一半，又推回去。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_19"
+  },
+  {
+   "time": 3193,
+   "text": "对它来说，刀大概和一根树枝没有分别。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_02_20"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "nodes": {
+    "n1": {
+      "text": {
+        "translate": "ymondf.aside.well.1"
+      },
+      "voice": "ymondf:voice/well_1",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n2"
+    },
+    "n2": {
+      "text": {
+        "translate": "ymondf.aside.well.2"
+      },
+      "voice": "ymondf:voice/well_2",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    }
+  }
+}

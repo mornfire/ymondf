@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3283,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "门后的东西没有出来，但风开始照着我的动作走。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_01"
+  },
+  {
+   "time": 186,
+   "text": "我抬手，风从左边来；我落手，风从右边来。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_02"
+  },
+  {
+   "time": 398,
+   "text": "它在学我，也在等我自己出错。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_03"
+  },
+  {
+   "time": 539,
+   "text": "我没有再挥手，改成慢慢地往中心走。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_04"
+  },
+  {
+   "time": 754,
+   "text": "中心就是那个圆，沙在圆里转，转得比刚才匀。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_05"
+  },
+  {
+   "time": 953,
+   "text": "走到圆边，我停下来，把定风珠放在沙上。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_06"
+  },
+  {
+   "time": 1091,
+   "text": "珠子陷下去一点，沙停止转动。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_07"
+  },
+  {
+   "time": 1235,
+   "text": "整片谷底安静得能听见远处水滴的声音。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_08"
+  },
+  {
+   "time": 1383,
+   "text": "然后，风发出一声长鸣。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_09"
+  },
+  {
+   "time": 1527,
+   "text": "长鸣不刺耳，很沉，像从地底传上来的号。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_10"
+  },
+  {
+   "time": 1691,
+   "text": "我抬头看不见天，谷口被沙封了一半。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_11"
+  },
+  {
+   "time": 1842,
+   "text": "我知道这一趟要打一场，只是不确定对手长什么样。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_12"
+  },
+  {
+   "time": 2034,
+   "text": "它没有形状，也没有固定的位置。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_13"
+  },
+  {
+   "time": 2172,
+   "text": "它只在这一片谷底里，能被我看见的时候，才需要我出手。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_14"
+  },
+  {
+   "time": 2364,
+   "text": "我重新捡起定风珠，握紧。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_15"
+  },
+  {
+   "time": 2496,
+   "text": "会动的风不怕刀，怕的是你站着不动，找它的空。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_16"
+  },
+  {
+   "time": 2704,
+   "text": "我站着，等它的空。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_17"
+  },
+  {
+   "time": 2820,
+   "text": "第七息，风分成了四股。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_18"
+  },
+  {
+   "time": 2932,
+   "text": "第八息，四股合回一股，直直朝我这边来。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_19"
+  },
+  {
+   "time": 3121,
+   "text": "我把珠子举到身前，开始跑。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_09_20"
+  }
+ ]
+}

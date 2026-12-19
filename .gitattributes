@@ -1,0 +1,16 @@
+# 统一换行：仓库内存 LF，工作区按平台
+* text=auto eol=lf
+
+# 二进制资源，禁止换行转换
+*.jar binary
+*.ogg binary
+*.png binary
+*.nbt binary
+*.ico binary
+*.ttf binary
+*.otf binary
+
+# Windows 脚本保持 CRLF 检出
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

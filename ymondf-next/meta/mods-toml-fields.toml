@@ -1,0 +1,4 @@
+# 出包时补进 jar 里 META-INF/neoforge.mods.toml 的顶层字段。
+# 旧工程 ymondf/src/main/resources 那份只管模组描述与依赖，这里只补它缺的项：
+# 键已存在就跳过，不重复、不覆盖，所以描述改了也不用同步到这边。
+displayTest="MATCH_VERSION"

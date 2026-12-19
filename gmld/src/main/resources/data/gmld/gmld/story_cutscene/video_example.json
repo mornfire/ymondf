@@ -1,0 +1,6 @@
+{
+  "type": "video",
+  "video_id": "gmld:videos/example",
+  "lock_movement": true,
+  "skippable": false
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "speaker_color": -11513734,
+  "nodes": {
+    "n1": {
+      "text": {
+        "translate": "ymondf.doc.mandate.1"
+      },
+      "voice": "ymondf:voice/docmandate_1",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n2"
+    },
+    "n2": {
+      "text": {
+        "translate": "ymondf.doc.mandate.2"
+      },
+      "voice": "ymondf:voice/docmandate_2",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    }
+  }
+}

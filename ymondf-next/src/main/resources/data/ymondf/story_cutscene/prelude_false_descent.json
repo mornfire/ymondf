@@ -1,0 +1,52 @@
+{
+ "schema": 3,
+ "duration": 388,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 1.0,
+    "ticks": 25
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "duration": 94,
+   "text": {
+    "translate": "ymondf.prelude.line.false.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/false_descent_1"
+  },
+  {
+   "time": 117,
+   "duration": 75,
+   "text": {
+    "translate": "ymondf.prelude.line.false.2"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/false_descent_2"
+  },
+  {
+   "time": 207,
+   "duration": 155,
+   "text": {
+    "translate": "ymondf.prelude.line.false.3"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/false_descent_3"
+  },
+  {
+   "time": 348,
+   "fade": {
+    "to": 0.0,
+    "ticks": 50
+   },
+   "actions": []
+  }
+ ]
+}

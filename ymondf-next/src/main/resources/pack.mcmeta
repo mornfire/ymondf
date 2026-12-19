@@ -1,0 +1,28 @@
+{
+  "pack": {
+    "pack_format": 34,
+    "description": "Ymondf"
+  },
+  "language": {
+    "zh_hk": {
+      "name": "繁體中文（香港）",
+      "region": "HK",
+      "bidirectional": false
+    },
+    "zh_tw": {
+      "name": "繁體中文（臺灣）",
+      "region": "TW",
+      "bidirectional": false
+    },
+    "ja_jp": {
+      "name": "日本語",
+      "region": "JP",
+      "bidirectional": false
+    },
+    "ko_kr": {
+      "name": "한국어",
+      "region": "KR",
+      "bidirectional": false
+    }
+  }
+}

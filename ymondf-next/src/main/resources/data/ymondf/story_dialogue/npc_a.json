@@ -1,0 +1,236 @@
+{
+  "schema": 3,
+  "start": "root",
+  "mode": "ambient",
+  "lock_movement": false,
+  "nodes": {
+    "root": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.root"
+      },
+      "voice": "ymondf:voice/npc_a_1",
+      "actions": [],
+      "options": [
+        {
+          "text": {
+            "translate": "ymondf.npc.a.opt.nails"
+          },
+          "next": "a_nails",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.a.opt.well"
+          },
+          "next": "a_well",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.a.opt.corridor"
+          },
+          "next": "a_corridor",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.a.opt.a_ruler"
+          },
+          "next": "a_ruler"
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.a.opt.a_measure"
+          },
+          "next": "a_measure"
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.a.opt.close"
+          },
+          "actions": []
+        }
+      ]
+    },
+    "a_nails": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_nails"
+      },
+      "voice": "ymondf:voice/npc_a_2",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "a_nails_2"
+    },
+    "a_nails_2": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_nails_2"
+      },
+      "voice": "ymondf:voice/npc_a_3",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:npc_a_nails"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "a_well": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_well"
+      },
+      "voice": "ymondf:voice/npc_a_4",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "a_well_2"
+    },
+    "a_well_2": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_well_2"
+      },
+      "voice": "ymondf:voice/npc_a_5",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:npc_a_well"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "a_corridor": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_corridor"
+      },
+      "voice": "ymondf:voice/npc_a_6",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "a_corridor_2"
+    },
+    "a_corridor_2": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_corridor_2"
+      },
+      "voice": "ymondf:voice/npc_a_7",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:npc_a_corridor"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "a_ruler": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_ruler"
+      },
+      "voice": "ymondf:voice/nt_a_ruler_1",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "a_ruler_2"
+    },
+    "a_ruler_2": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_ruler_2"
+      },
+      "voice": "ymondf:voice/nt_a_ruler_2",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:yan_rule_shown"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "a_measure": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_measure"
+      },
+      "voice": "ymondf:voice/nt_a_measure_1",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "a_measure_2"
+    },
+    "a_measure_2": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.a.a_measure_2"
+      },
+      "voice": "ymondf:voice/nt_a_measure_2",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:yan_measured_form"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    }
+  },
+  "speaker_color": -7359799,
+  "portrait": "ymondf:npc_a"
+}

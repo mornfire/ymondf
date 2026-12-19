@@ -1,0 +1,42 @@
+{
+ "id": "quest_mw24_talk",
+ "start": "n1",
+ "nodes": {
+  "n1": {
+   "id": "n1",
+   "text": "风里的铁锈味，是石头生锈吗？",
+   "next": "n2",
+   "voice": "ymondf:voice/quest_mw24_talk_01"
+  },
+  "n2": {
+   "id": "n2",
+   "text": "这片谷底没有铁，也没有水。",
+   "next": "n3",
+   "voice": "ymondf:voice/quest_mw24_talk_02"
+  },
+  "n3": {
+   "id": "n3",
+   "text": "那味道是哪来的？",
+   "next": "n4",
+   "voice": "ymondf:voice/quest_mw24_talk_03"
+  },
+  "n4": {
+   "id": "n4",
+   "text": "是风自己带来的。它穿过什么，就带什么的味道。",
+   "next": "n5",
+   "voice": "ymondf:voice/quest_mw24_talk_04"
+  },
+  "n5": {
+   "id": "n5",
+   "text": "那它是从很远的地方吹来的。",
+   "next": "n6",
+   "voice": "ymondf:voice/quest_mw24_talk_05"
+  },
+  "n6": {
+   "id": "n6",
+   "text": "不止很远。是很深。",
+   "next": null,
+   "voice": "ymondf:voice/quest_mw24_talk_06"
+  }
+ }
+}

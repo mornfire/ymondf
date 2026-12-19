@@ -1,0 +1,195 @@
+{
+  "schema": 3,
+  "start": "root",
+  "mode": "ambient",
+  "lock_movement": false,
+  "nodes": {
+    "root": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.b.root"
+      },
+      "voice": "ymondf:voice/npc_b_1",
+      "actions": [],
+      "options": [
+        {
+          "text": {
+            "translate": "ymondf.npc.b.opt.nails"
+          },
+          "next": "b_nails",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.b.opt.well"
+          },
+          "next": "b_well",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.b.opt.corridor"
+          },
+          "next": "b_corridor",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.b.opt.b_merge"
+          },
+          "next": "b_merge"
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.b.opt.close"
+          },
+          "actions": []
+        }
+      ]
+    },
+    "b_nails": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.b.b_nails"
+      },
+      "voice": "ymondf:voice/npc_b_2",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "b_nails_2"
+    },
+    "b_nails_2": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.b.b_nails_2"
+      },
+      "voice": "ymondf:voice/npc_b_3",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:npc_b_nails"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "b_well": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.b.b_well"
+      },
+      "voice": "ymondf:voice/npc_b_4",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "b_well_2"
+    },
+    "b_well_2": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.b.b_well_2"
+      },
+      "voice": "ymondf:voice/npc_b_5",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:npc_b_well"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "b_corridor": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.b.b_corridor"
+      },
+      "voice": "ymondf:voice/npc_b_6",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "b_corridor_2"
+    },
+    "b_corridor_2": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.b.b_corridor_2"
+      },
+      "voice": "ymondf:voice/npc_b_7",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:npc_b_corridor"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "b_merge": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.b.b_merge"
+      },
+      "voice": "ymondf:voice/nt_b_merge_1",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "b_merge_2"
+    },
+    "b_merge_2": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.b.b_merge_2"
+      },
+      "voice": "ymondf:voice/nt_b_merge_2",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:roster_merged_cell"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    }
+  },
+  "speaker_color": -3562392,
+  "portrait": "ymondf:npc_b"
+}

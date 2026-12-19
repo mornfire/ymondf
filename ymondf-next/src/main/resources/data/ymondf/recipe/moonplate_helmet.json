@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["XXX", "X X"],
+  "key": { "X": { "item": "ymondf:moon_shard" } },
+  "result": { "id": "ymondf:moonplate_helmet", "count": 1 }
+}

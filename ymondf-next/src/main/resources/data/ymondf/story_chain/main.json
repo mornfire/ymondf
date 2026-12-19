@@ -1,0 +1,638 @@
+{
+  "id": "ymondf:main",
+  "nodes": [
+    {
+      "id": "wax",
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_joined"
+        },
+        {
+          "type": "night"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_wax"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:form_two_columns"
+        }
+      ]
+    },
+    {
+      "id": "mandate",
+      "after": [
+        "wax"
+      ],
+      "when": [
+        {
+          "type": "near",
+          "x": 280,
+          "z": -260,
+          "radius": 40
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_mandate"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:mandate_bare"
+        }
+      ]
+    },
+    {
+      "id": "chen",
+      "after": [
+        "mandate"
+      ],
+      "when": [
+        {
+          "type": "night",
+          "value": false
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_chen"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:nail_words_known"
+        }
+      ]
+    },
+    {
+      "id": "yan_ruler",
+      "after": [
+        "chen"
+      ],
+      "when": [
+        {
+          "type": "near",
+          "x": 280,
+          "z": -260,
+          "radius": 40
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:yan_rule_shown"
+        }
+      ]
+    },
+    {
+      "id": "pottery",
+      "after": [
+        "mandate"
+      ],
+      "when": [
+        {
+          "type": "near",
+          "x": 420,
+          "z": -380,
+          "radius": 48
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_pottery"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:pottery_testimony"
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "after": [
+        "pottery"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_corridor"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:receipt_half_owned"
+        }
+      ]
+    },
+    {
+      "id": "indent",
+      "after": [
+        "receipt"
+      ],
+      "when": [
+        {
+          "type": "night"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_indent"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:object_indent"
+        }
+      ]
+    },
+    {
+      "id": "carbon",
+      "after": [
+        "indent"
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_carbon"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:carbon_matched"
+        }
+      ]
+    },
+    {
+      "id": "yan_measure",
+      "after": [
+        "carbon"
+      ],
+      "when": [
+        {
+          "type": "near",
+          "x": 280,
+          "z": -260,
+          "radius": 40
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:yan_measured_form"
+        }
+      ]
+    },
+    {
+      "id": "roster",
+      "after": [
+        "carbon"
+      ],
+      "when": [
+        {
+          "type": "near",
+          "x": 420,
+          "z": -380,
+          "radius": 48
+        },
+        {
+          "type": "night"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_roster"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:roster_merged_cell"
+        }
+      ]
+    },
+    {
+      "id": "issued",
+      "after": [
+        "roster"
+      ],
+      "when": [
+        {
+          "type": "near",
+          "x": 420,
+          "z": -380,
+          "radius": 48
+        },
+        {
+          "type": "night"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_issue"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:issued_time_known"
+        }
+      ]
+    },
+    {
+      "id": "assemble",
+      "after": [
+        "issued"
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:receipt_assembled"
+        },
+        {
+          "type": "message",
+          "key": "ymondf.chain.receipt_assembled"
+        }
+      ]
+    },
+    {
+      "id": "notice",
+      "after": [
+        "assemble"
+      ],
+      "when": [
+        {
+          "type": "night"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_notice"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:objection_open"
+        }
+      ]
+    },
+    {
+      "id": "resign",
+      "after": [
+        "notice"
+      ],
+      "when": [
+        {
+          "type": "near",
+          "x": 280,
+          "z": -260,
+          "radius": 40
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_resign"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:object_is_you"
+        }
+      ]
+    },
+    {
+      "id": "choice",
+      "after": [
+        "resign"
+      ],
+      "when": [
+        {
+          "type": "near",
+          "x": 420,
+          "z": -380,
+          "radius": 48
+        },
+        {
+          "type": "night"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_choice"
+        }
+      ]
+    },
+    {
+      "id": "nail_ten",
+      "after": [
+        "choice"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.altar_amethyst"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_nailten"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:nail_ten_answered"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "after": [
+        "nail_ten"
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_order"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:handover_order_known"
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "after": [
+        "order"
+      ],
+      "when": [
+        {
+          "type": "time",
+          "min": 18000,
+          "max": 18200
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_doc_final"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:blackhole_opened"
+        }
+      ]
+    },
+    {
+      "id": "cine_door",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_joined"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "cine_door"
+        }
+      ]
+    },
+    {
+      "id": "cine_nail",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:carbon_matched"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "cine_nail"
+        }
+      ]
+    },
+    {
+      "id": "cine_wax",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:form_two_columns"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "cine_wax"
+        }
+      ]
+    },
+    {
+      "id": "cine_well",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_well"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "cine_well"
+        }
+      ]
+    },
+    {
+      "id": "cine_corridor",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_corridor"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "cine_corridor"
+        }
+      ]
+    },
+    {
+      "id": "cine_ledger",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:roster_merged_cell"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "cine_ledger"
+        }
+      ]
+    },
+    {
+      "id": "cine_shard",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:shard_bound"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "cine_shard"
+        }
+      ]
+    },
+    {
+      "id": "cine_after",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:handover_order_known"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "cine_after"
+        }
+      ]
+    },
+    {
+      "id": "vision_one",
+      "after": [],
+      "when": [
+        {
+          "type": "counter",
+          "key": "ymondf:prelude_pages",
+          "min": 1
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "moon_vision_1"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:moon_vision_1"
+        }
+      ]
+    },
+    {
+      "id": "vision_two",
+      "after": [
+        "vision_one"
+      ],
+      "when": [
+        {
+          "type": "counter",
+          "key": "ymondf:prelude_pages",
+          "min": 3
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "moon_vision_2"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:moon_vision_2"
+        }
+      ]
+    },
+    {
+      "id": "vision_three",
+      "after": [
+        "vision_two"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_dim"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "moon_vision_3"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:moon_vision_3"
+        }
+      ]
+    },
+    {
+      "id": "nails_toll",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.altar_amethyst"
+        }
+      ],
+      "then": [
+        {
+          "type": "cutscene",
+          "id": "prelude_nails"
+        }
+      ]
+    },
+    {
+      "id": "tutorial",
+      "after": [],
+      "when": [
+        {
+          "type": "counter",
+          "key": "ymondf:prelude_played",
+          "min": 5
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "prelude_tutorial"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:tutorial_seen"
+        }
+      ]
+    },
+    {
+      "id": "moon_pretalk",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_altar"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "moon_pretalk"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "ymondf:interlude",
+  "nodes": [
+    {
+      "id": "interlude_01",
+      "after": [
+        "quest_mw01"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_01"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_01"
+        }
+      ]
+    },
+    {
+      "id": "interlude_02",
+      "after": [
+        "quest_mw02"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_02"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_02"
+        }
+      ]
+    },
+    {
+      "id": "interlude_03",
+      "after": [
+        "quest_mw03"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_03"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_03"
+        }
+      ]
+    },
+    {
+      "id": "interlude_04",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_05"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_04"
+        }
+      ]
+    },
+    {
+      "id": "interlude_05",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_06"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_05"
+        }
+      ]
+    },
+    {
+      "id": "interlude_06",
+      "after": [
+        "quest_mw10"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_10"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_06"
+        }
+      ]
+    },
+    {
+      "id": "interlude_07",
+      "after": [
+        "quest_mw14"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_14"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_07"
+        }
+      ]
+    },
+    {
+      "id": "interlude_08",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_17"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_08"
+        }
+      ]
+    },
+    {
+      "id": "interlude_09",
+      "after": [
+        "quest_mw22"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_22"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_09"
+        }
+      ]
+    },
+    {
+      "id": "interlude_10",
+      "after": [
+        "quest_mw28"
+      ],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_28"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_10"
+        }
+      ]
+    },
+    {
+      "id": "interlude_11",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_40"
+        }
+      ],
+      "then": [
+        {
+          "type": "dialogue",
+          "id": "interlude_11"
+        }
+      ]
+    }
+  ]
+}

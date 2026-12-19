@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3411,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "第六根柱子和第七根之间，地上插着一面旧旗。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_01"
+  },
+  {
+   "time": 154,
+   "text": "旗面已经看不出颜色，只剩一根杆子还立着。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_02"
+  },
+  {
+   "time": 327,
+   "text": "杆顶绑着风向标，指向谷底深处。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_03"
+  },
+  {
+   "time": 478,
+   "text": "风向标的轴是坏的，风从哪吹来它都不动。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_04"
+  },
+  {
+   "time": 680,
+   "text": "但它的指头一直朝着同一个方向。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_05"
+  },
+  {
+   "time": 799,
+   "text": "指的方向有一处凹陷，被沙盖着。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_06"
+  },
+  {
+   "time": 937,
+   "text": "我拿刀背把沙刮开，下面是一段石阶。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_07"
+  },
+  {
+   "time": 1085,
+   "text": "石阶往下，一级比一级窄，最后只剩一只脚宽。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_08"
+  },
+  {
+   "time": 1271,
+   "text": "阶底有一个方形的空间，四面墙都有刻痕。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_09"
+  },
+  {
+   "time": 1431,
+   "text": "刻痕不是字，是线，一段接一段，密密麻麻。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_10"
+  },
+  {
+   "time": 1620,
+   "text": "中间一块石板上放着三样东西：一截断绳、一枚铁扣、一片干硬的面饼。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_11"
+  },
+  {
+   "time": 1905,
+   "text": "面饼上还有牙印。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_12"
+  },
+  {
+   "time": 2024,
+   "text": "这三样东西摆得很整齐，像有人临走前收拾过。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_13"
+  },
+  {
+   "time": 2178,
+   "text": "没有人会在这个时候收拾东西，除非他知道自己回不来。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_14"
+  },
+  {
+   "time": 2383,
+   "text": "我把断绳和铁扣收起来，面饼留在原处。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_15"
+  },
+  {
+   "time": 2556,
+   "text": "石室顶上有一个洞，风从洞里下来，带着细沙。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_16"
+  },
+  {
+   "time": 2726,
+   "text": "沙落在石板上，落成一条线，指着南面那面墙。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_17"
+  },
+  {
+   "time": 2890,
+   "text": "墙上有门，门被人从外面用石头顶住了。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_18"
+  },
+  {
+   "time": 3028,
+   "text": "顶门的石头很重，我一个人搬不动，只能看着。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_19"
+  },
+  {
+   "time": 3208,
+   "text": "门后传来风声，不是细碎的，是一整片的。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_03_20"
+  }
+ ]
+}

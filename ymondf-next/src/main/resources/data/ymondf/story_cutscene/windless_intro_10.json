@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3757,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "我把这一趟记下来，写完最后一句就停笔。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_01"
+  },
+  {
+   "time": 132,
+   "text": "第一句是：它不怕刀，怕的是被看清。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_02"
+  },
+  {
+   "time": 324,
+   "text": "第二句是：它的力气从四面八方来，落点只有一个。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_03"
+  },
+  {
+   "time": 526,
+   "text": "第三句是：石柱是它的掩体，不是我的。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_04"
+  },
+  {
+   "time": 677,
+   "text": "第四句是：风眼在动的时候，人不能跟着动，得等它停。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_05"
+  },
+  {
+   "time": 892,
+   "text": "第五句是：它凝聚的时候才有胆子，所以别在它散着的时候跟它耗。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_06"
+  },
+  {
+   "time": 1123,
+   "text": "第六句是：定风珠能顶住一半的压，剩下一半靠腿。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_07"
+  },
+  {
+   "time": 1424,
+   "text": "第七句是：看门的那块石头，我搬不动，别硬搬。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_08"
+  },
+  {
+   "time": 1610,
+   "text": "我把纸收好，站起来。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_09"
+  },
+  {
+   "time": 1719,
+   "text": "谷底的沙已经完全被扫开，露出下面的石面。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_10"
+  },
+  {
+   "time": 1908,
+   "text": "石面上有旧的槽，槽的形状和十四根柱子的位置对得上。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_11"
+  },
+  {
+   "time": 2107,
+   "text": "这不是天然形成的谷，这是有人造的场。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_12"
+  },
+  {
+   "time": 2271,
+   "text": "造这个场的人，比那七个早得多。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_13"
+  },
+  {
+   "time": 2399,
+   "text": "他们造它，大概就是为了让某样东西被留在这里。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_14"
+  },
+  {
+   "time": 2572,
+   "text": "我走出圆的时候，风没有跟。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_15"
+  },
+  {
+   "time": 2678,
+   "text": "回头看，透明的人形又出现了，坐在第十四根柱子旁边。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_16"
+  },
+  {
+   "time": 2890,
+   "text": "它没有动，只是抬了一下手，像在道别，也像在示意我别回头。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_17"
+  },
+  {
+   "time": 3137,
+   "text": "我走出了谷口，沙子跟着落下来，把口子重新封住。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_18"
+  },
+  {
+   "time": 3333,
+   "text": "外头天已经黑了，风是普通的夜风。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_19"
+  },
+  {
+   "time": 3525,
+   "text": "我在谷口坐了很久，然后起身回去填那两个空格。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_10_20"
+  }
+ ]
+}

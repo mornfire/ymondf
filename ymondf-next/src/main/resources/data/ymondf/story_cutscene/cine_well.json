@@ -1,0 +1,252 @@
+{
+ "schema": 3,
+ "duration": 661,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 1.0,
+    "ticks": 1
+   },
+   "actions": []
+  },
+  {
+   "time": 20,
+   "fade": {
+    "to": 0.0,
+    "ticks": 24
+   },
+   "actions": []
+  },
+  {
+   "time": 25,
+   "sound": {
+    "sound": {
+     "sound_id": "minecraft:block.conduit.ambient"
+    },
+    "volume": 0.6,
+    "pitch": 0.6
+   },
+   "actions": []
+  },
+  {
+   "time": 30,
+   "duration": 70,
+   "text": {
+    "translate": "ymondf.cine.cine_well.1"
+   },
+   "voice": "ymondf:voice/cine_cine_well_1",
+   "actions": []
+  },
+  {
+   "time": 100,
+   "duration": 90,
+   "text": {
+    "translate": "ymondf.cine.cine_well.2"
+   },
+   "voice": "ymondf:voice/cine_cine_well_2",
+   "actions": []
+  },
+  {
+   "time": 200,
+   "duration": 80,
+   "text": {
+    "translate": "ymondf.cine.cine_well.3"
+   },
+   "voice": "ymondf:voice/cine_cine_well_3",
+   "actions": [],
+   "sound": {
+    "sound": {
+     "sound_id": "minecraft:block.amethyst_block.chime"
+    },
+    "volume": 0.9,
+    "pitch": 1.4
+   }
+  },
+  {
+   "time": 300,
+   "sound": {
+    "sound": {
+     "sound_id": "minecraft:block.amethyst_block.resonate"
+    },
+    "volume": 1.0,
+    "pitch": 0.6
+   },
+   "actions": []
+  },
+  {
+   "time": 340,
+   "duration": 40,
+   "text": {
+    "translate": "ymondf.cine.cine_well.4"
+   },
+   "voice": "ymondf:voice/cine_cine_well_4",
+   "actions": []
+  },
+  {
+   "time": 380,
+   "sound": {
+    "sound": {
+     "sound_id": "minecraft:block.conduit.activate"
+    },
+    "volume": 0.9,
+    "pitch": 0.8
+   },
+   "actions": []
+  },
+  {
+   "time": 430,
+   "duration": 100,
+   "text": {
+    "translate": "ymondf.cine.cine_well.5"
+   },
+   "voice": "ymondf:voice/cine_cine_well_5",
+   "actions": []
+  },
+  {
+   "time": 470,
+   "actions": [
+    {
+     "type": "set_phase",
+     "phase": "well_open"
+    },
+    {
+     "type": "set_flag",
+     "flag": "ymondf:well_open",
+     "value": true,
+     "scope": "world"
+    }
+   ]
+  },
+  {
+   "time": 520,
+   "duration": 90,
+   "text": {
+    "translate": "ymondf.cine.cine_well.6"
+   },
+   "voice": "ymondf:voice/cine_cine_well_6",
+   "actions": []
+  },
+  {
+   "time": 560,
+   "sound": {
+    "sound": {
+     "sound_id": "minecraft:item.book.page_turn"
+    },
+    "volume": 0.8,
+    "pitch": 1.0
+   },
+   "actions": []
+  },
+  {
+   "time": 620,
+   "fade": {
+    "to": 1.0,
+    "ticks": 20
+   },
+   "actions": []
+  }
+ ],
+ "camera_anchor": "player",
+ "camera": [
+  {
+   "time": 0,
+   "position": [
+    0.5,
+    1.2,
+    3.2
+   ],
+   "yaw": 0,
+   "pitch": 32,
+   "fov": 68,
+   "easing": "ease_in"
+  },
+  {
+   "time": 60,
+   "position": [
+    0.5,
+    0.6,
+    2.6
+   ],
+   "yaw": 0,
+   "pitch": 14,
+   "fov": 62,
+   "easing": "ease_in_out"
+  },
+  {
+   "time": 200,
+   "position": [
+    0.5,
+    0.5,
+    2.2
+   ],
+   "yaw": 0,
+   "pitch": 8,
+   "fov": 58,
+   "easing": "ease_in_out"
+  },
+  {
+   "time": 260,
+   "position": [
+    1.6,
+    0.9,
+    1.6
+   ],
+   "yaw": 38,
+   "pitch": 4,
+   "fov": 56,
+   "easing": "ease_in"
+  },
+  {
+   "time": 360,
+   "position": [
+    0.5,
+    6.0,
+    1.4
+   ],
+   "yaw": 20,
+   "pitch": -28,
+   "fov": 70,
+   "easing": "ease_in_out"
+  },
+  {
+   "time": 430,
+   "position": [
+    0.5,
+    11.5,
+    1.2
+   ],
+   "yaw": 0,
+   "pitch": -40,
+   "fov": 76,
+   "easing": "ease_out"
+  },
+  {
+   "time": 500,
+   "position": [
+    0.5,
+    12.0,
+    0.5
+   ],
+   "yaw": 0,
+   "pitch": -6,
+   "fov": 70,
+   "easing": "ease_in_out"
+  },
+  {
+   "time": 620,
+   "position": [
+    0.5,
+    1.4,
+    2.8
+   ],
+   "yaw": 0,
+   "pitch": 6,
+   "fov": 68,
+   "easing": "ease_in_out"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "schema": 3,
+ "duration": 171,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "duration": 145,
+   "text": {
+    "translate": "ymondf.prelude.line.bed_foot.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/bed_foot_1"
+  }
+ ]
+}

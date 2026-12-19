@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1346,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "那七个人是自愿进谷的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_01"
+  },
+  {
+   "time": 151,
+   "text": "领头的是个测绘员，叫林。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_02"
+  },
+  {
+   "time": 266,
+   "text": "林画了十四根柱的第一张图。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_03"
+  },
+  {
+   "time": 397,
+   "text": "他们进去了十七天。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_04"
+  },
+  {
+   "time": 525,
+   "text": "第十七天晚上，六个人停下。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_05"
+  },
+  {
+   "time": 656,
+   "text": "林一个人继续往里。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_06"
+  },
+  {
+   "time": 768,
+   "text": "第二天早上，只有林走出来。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_07"
+  },
+  {
+   "time": 880,
+   "text": "林没有回家，也没有回营地。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_08"
+  },
+  {
+   "time": 1018,
+   "text": "林走到谷口，把石头顶在门上。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_09"
+  },
+  {
+   "time": 1127,
+   "text": "然后林往谷底走回去，再也没有出来。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw19_10"
+  }
+ ]
+}

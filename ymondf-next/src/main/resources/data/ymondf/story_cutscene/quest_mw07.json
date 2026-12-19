@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1573,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "档案员把顶门的那块石头画成图。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_01"
+  },
+  {
+   "time": 141,
+   "text": "他画得很慢，每一笔都在想。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_02"
+  },
+  {
+   "time": 256,
+   "text": "画完他说：这块石头有四百二十斤。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_03"
+  },
+  {
+   "time": 416,
+   "text": "四百二十斤，一个人搬不动。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_04"
+  },
+  {
+   "time": 576,
+   "text": "两个人也搬不动。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_05"
+  },
+  {
+   "time": 675,
+   "text": "但门是从外面顶住的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_06"
+  },
+  {
+   "time": 784,
+   "text": "也就是说，顶门的时候，至少有三个人一起动手。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_07"
+  },
+  {
+   "time": 973,
+   "text": "我说不对，门后还有六个人。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_08"
+  },
+  {
+   "time": 1165,
+   "text": "档案员愣了一下，说那就要重新算。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_09"
+  },
+  {
+   "time": 1338,
+   "text": "他把图翻过来，在背面写了一句：外面四个，里面六个。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw07_10"
+  }
+ ]
+}

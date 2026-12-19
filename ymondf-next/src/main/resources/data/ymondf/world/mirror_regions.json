@@ -1,0 +1,107 @@
+{
+  "flag": "ymondf:world_mirrored",
+  "palette": {
+    "minecraft:stone": "minecraft:tuff",
+    "minecraft:cobblestone": "minecraft:deepslate",
+    "minecraft:stone_bricks": "minecraft:deepslate_bricks",
+    "minecraft:mossy_stone_bricks": "minecraft:deepslate_tiles",
+    "minecraft:oak_planks": "minecraft:dark_oak_planks",
+    "minecraft:oak_log": "minecraft:dark_oak_log",
+    "minecraft:oak_leaves": "minecraft:dark_oak_leaves",
+    "minecraft:oak_fence": "minecraft:dark_oak_fence",
+    "minecraft:glass": "minecraft:tinted_glass",
+    "minecraft:torch": "minecraft:soul_torch",
+    "minecraft:lantern": "minecraft:soul_lantern",
+    "minecraft:water": "minecraft:ice",
+    "minecraft:grass_block": "minecraft:podzol",
+    "minecraft:dirt": "minecraft:coarse_dirt",
+    "minecraft:gravel": "minecraft:basalt",
+    "minecraft:sand": "minecraft:soul_sand",
+    "minecraft:fire": "minecraft:soul_fire",
+    "minecraft:lava": "minecraft:blue_ice"
+  },
+  "regions": [
+    {
+      "id": "station_a",
+      "anchor": "station_a",
+      "offset": [
+        -12,
+        -6,
+        -12
+      ],
+      "size": [
+        25,
+        12,
+        25
+      ],
+      "flip_x": true,
+      "tier": "partial"
+    },
+    {
+      "id": "station_b",
+      "anchor": "station_b",
+      "offset": [
+        -12,
+        -6,
+        -12
+      ],
+      "size": [
+        25,
+        12,
+        25
+      ],
+      "flip_x": true,
+      "tier": "partial"
+    },
+    {
+      "id": "station_c",
+      "anchor": "station_c",
+      "offset": [
+        -12,
+        -6,
+        -12
+      ],
+      "size": [
+        25,
+        12,
+        25
+      ],
+      "flip_x": true,
+      "tier": "partial"
+    },
+    {
+      "id": "well",
+      "anchor": "well",
+      "offset": [
+        -7,
+        -11,
+        -7
+      ],
+      "size": [
+        15,
+        15,
+        15
+      ],
+      "flip_x": false,
+      "tier": "full",
+      "replace": {}
+    },
+    {
+      "id": "passage",
+      "anchor": "well",
+      "offset": [
+        -12,
+        -15,
+        8
+      ],
+      "size": [
+        25,
+        10,
+        31
+      ],
+      "flip_x": true,
+      "tier": "full",
+      "replace": {}
+    }
+  ]
+}

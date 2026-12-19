@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "ymondf:block/station_inlay",
+    "end": "ymondf:block/station_inlay"
+  }
+}

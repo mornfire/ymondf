@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3200,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "第十四根柱子立得比别的都正。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_01"
+  },
+  {
+   "time": 125,
+   "text": "柱身上刻的东西和别处不一样，是整段的字。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_02"
+  },
+  {
+   "time": 292,
+   "text": "字迹被风磨过，剩下能认出的只有几十个。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_03"
+  },
+  {
+   "time": 462,
+   "text": "大致意思是：前一队人来过，一共七个。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_04"
+  },
+  {
+   "time": 610,
+   "text": "七个走了进去，出来一个。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_05"
+  },
+  {
+   "time": 729,
+   "text": "出来的人没有回营地，而是把门从外面顶上了。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_06"
+  },
+  {
+   "time": 893,
+   "text": "顶门的那块石头，就压在我刚才看见的那道门上。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_07"
+  },
+  {
+   "time": 1041,
+   "text": "所以门后不是空的。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_08"
+  },
+  {
+   "time": 1147,
+   "text": "门后是那六个人，以及他们碰上的东西。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_09"
+  },
+  {
+   "time": 1295,
+   "text": "我坐在柱子底下想了很久。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_10"
+  },
+  {
+   "time": 1407,
+   "text": "想的是：如果早知道回不来，为什么还要往里走。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_11"
+  },
+  {
+   "time": 1603,
+   "text": "想到最后，答案很简单：他们和我一样，只是来填两个空格。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_12"
+  },
+  {
+   "time": 1799,
+   "text": "我把石头上的字抄在纸上，抄的时候手很稳。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_13"
+  },
+  {
+   "time": 2004,
+   "text": "抄完把纸折好，塞进内袋。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_14"
+  },
+  {
+   "time": 2180,
+   "text": "这张纸是这一趟里唯一必须带回去的东西。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_15"
+  },
+  {
+   "time": 2350,
+   "text": "剩下的都是可以扔的。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_16"
+  },
+  {
+   "time": 2462,
+   "text": "我把干粮从袋子里拿出来，放在柱底，留给下一个人。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_17"
+  },
+  {
+   "time": 2613,
+   "text": "站起身的时候，风又起了，这次是从四面八方一起起。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_18"
+  },
+  {
+   "time": 2818,
+   "text": "四面八方的风撞在谷底，撞出一个很低的音。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_19"
+  },
+  {
+   "time": 3026,
+   "text": "像有人在很深的地方，把一口气叹完。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_07_20"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "duration": 798,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 1.0,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "fade": {
+    "to": 0.0,
+    "ticks": 25
+   },
+   "actions": []
+  },
+  {
+   "time": 80,
+   "duration": 90,
+   "text": {
+    "translate": "ymondf.cine.cine_shard.1"
+   },
+   "voice": "ymondf:voice/cine_cine_shard_1",
+   "actions": []
+  },
+  {
+   "time": 195,
+   "duration": 97,
+   "text": {
+    "translate": "ymondf.cine.cine_shard.2"
+   },
+   "voice": "ymondf:voice/cine_cine_shard_2",
+   "actions": []
+  },
+  {
+   "time": 320,
+   "duration": 100,
+   "text": {
+    "translate": "ymondf.cine.cine_shard.3"
+   },
+   "voice": "ymondf:voice/cine_cine_shard_3",
+   "actions": []
+  },
+  {
+   "time": 442,
+   "fade": {
+    "to": 1.0,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 482,
+   "duration": 151,
+   "text": {
+    "translate": "ymondf.cine.cine_shard.4"
+   },
+   "voice": "ymondf:voice/cine_cine_shard_4",
+   "actions": []
+  },
+  {
+   "time": 613,
+   "fade": {
+    "to": 0.0,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 653,
+   "duration": 123,
+   "text": {
+    "translate": "ymondf.cine.cine_shard.5"
+   },
+   "voice": "ymondf:voice/cine_cine_shard_5",
+   "actions": []
+  }
+ ]
+}

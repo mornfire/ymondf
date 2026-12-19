@@ -1,0 +1,91 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "speaker_color": -11513734,
+  "nodes": {
+    "n1": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.doc.choice.root"
+      },
+      "voice": "ymondf:voice/choice_root_1",
+      "options": [
+        {
+          "text": {
+            "translate": "ymondf.doc.choice.opt.a_keep_gate"
+          },
+          "next": "a_keep_gate",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.doc.choice.opt.a_keep_roster"
+          },
+          "next": "a_keep_roster",
+          "actions": []
+        }
+      ],
+      "actions": []
+    },
+    "a_keep_gate": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.doc.choice.a_keep_gate.1"
+      },
+      "voice": "ymondf:voice/choice_a_keep_gate_1",
+      "options": [],
+      "actions": [],
+      "next": "a_keep_gate_2"
+    },
+    "a_keep_gate_2": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.doc.choice.a_keep_gate.2"
+      },
+      "voice": "ymondf:voice/choice_a_keep_gate_2",
+      "options": [],
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:kept_gate_use"
+        }
+      ]
+    },
+    "a_keep_roster": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.doc.choice.a_keep_roster.1"
+      },
+      "voice": "ymondf:voice/choice_a_keep_roster_1",
+      "options": [],
+      "actions": [],
+      "next": "a_keep_roster_2"
+    },
+    "a_keep_roster_2": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.doc.choice.a_keep_roster.2"
+      },
+      "voice": "ymondf:voice/choice_a_keep_roster_2",
+      "options": [],
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:kept_roster_exception"
+        }
+      ]
+    }
+  }
+}

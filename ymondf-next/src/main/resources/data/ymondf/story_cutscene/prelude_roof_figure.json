@@ -1,0 +1,43 @@
+{
+ "schema": 3,
+ "duration": 273,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 0.35,
+    "ticks": 10
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "duration": 123,
+   "text": {
+    "translate": "ymondf.prelude.line.roof_figure.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/roof_figure_1"
+  },
+  {
+   "time": 143,
+   "duration": 100,
+   "text": {
+    "translate": "ymondf.prelude.line.roof_figure.2"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/roof_figure_2"
+  },
+  {
+   "time": 233,
+   "fade": {
+    "to": 0.0,
+    "ticks": 10
+   },
+   "actions": []
+  }
+ ]
+}

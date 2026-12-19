@@ -1,0 +1,34 @@
+{
+ "schema": 3,
+ "duration": 192,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 0.4,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "duration": 100,
+   "text": {
+    "translate": "ymondf.prelude.line.edge_shadow.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/edge_shadow_1"
+  },
+  {
+   "time": 152,
+   "fade": {
+    "to": 0.0,
+    "ticks": 20
+   },
+   "actions": []
+  }
+ ]
+}

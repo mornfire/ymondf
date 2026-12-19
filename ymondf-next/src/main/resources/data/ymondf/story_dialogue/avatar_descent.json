@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "start": "root",
+  "lock_movement": true,
+  "nodes": {
+    "root": {
+      "speaker": {
+        "text": "???"
+      },
+      "text": {
+        "translate": "ymondf.cutscene.line5"
+      },
+      "next": "warn",
+      "actions": [],
+      "options": [],
+      "identity": {
+        "translate": "ymondf.avatar.identity"
+      },
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    },
+    "warn": {
+      "speaker": {
+        "text": "???"
+      },
+      "text": {
+        "translate": "ymondf.cutscene.line6"
+      },
+      "actions": [],
+      "options": [],
+      "identity": {
+        "translate": "ymondf.avatar.identity"
+      },
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    }
+  }
+}

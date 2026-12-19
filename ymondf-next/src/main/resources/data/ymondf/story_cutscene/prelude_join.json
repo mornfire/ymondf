@@ -1,0 +1,43 @@
+{
+ "schema": 3,
+ "duration": 321,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 0.4,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "duration": 139,
+   "text": {
+    "translate": "ymondf.prelude.line.join.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/join_1"
+  },
+  {
+   "time": 162,
+   "duration": 123,
+   "text": {
+    "translate": "ymondf.prelude.line.join.2"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/join_2"
+  },
+  {
+   "time": 281,
+   "fade": {
+    "to": 0.0,
+    "ticks": 30
+   },
+   "actions": []
+  }
+ ]
+}

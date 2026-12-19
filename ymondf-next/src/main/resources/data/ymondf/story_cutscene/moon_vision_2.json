@@ -1,0 +1,49 @@
+{
+ "schema": 3,
+ "duration": 200,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 1.0,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "fade": {
+    "to": 0.9,
+    "ticks": 30
+   },
+   "actions": []
+  },
+  {
+   "time": 80,
+   "duration": 150,
+   "text": {
+    "translate": "ymondf.moon.vision.2.line"
+   },
+   "actions": []
+  },
+  {
+   "time": 120,
+   "fade": {
+    "to": 1.0,
+    "ticks": 25
+   },
+   "actions": []
+  },
+  {
+   "time": 160,
+   "fade": {
+    "to": 0.0,
+    "ticks": 25
+   },
+   "actions": []
+  }
+ ]
+}

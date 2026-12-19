@@ -1,0 +1,100 @@
+{
+ "schema": 3,
+ "duration": 300,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 1.0,
+    "ticks": 1
+   },
+   "actions": []
+  },
+  {
+   "time": 20,
+   "fade": {
+    "to": 0.0,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 24,
+   "sound": {
+    "sound": {
+     "sound_id": "ymondf:receipt.print"
+    },
+    "volume": 0.7,
+    "pitch": 1.0
+   },
+   "actions": []
+  },
+  {
+   "time": 30,
+   "duration": 10,
+   "text": {
+    "translate": "ymondf.cine.cine_receipt.title"
+   },
+   "actions": []
+  },
+  {
+   "time": 45,
+   "duration": 35,
+   "text": {
+    "translate": "ymondf.cine.cine_receipt.seg.1"
+   },
+   "actions": []
+  },
+  {
+   "time": 80,
+   "duration": 35,
+   "text": {
+    "translate": "ymondf.cine.cine_receipt.seg.2"
+   },
+   "actions": []
+  },
+  {
+   "time": 115,
+   "duration": 35,
+   "text": {
+    "translate": "ymondf.cine.cine_receipt.seg.3"
+   },
+   "actions": []
+  },
+  {
+   "time": 150,
+   "duration": 35,
+   "text": {
+    "translate": "ymondf.cine.cine_receipt.seg.4"
+   },
+   "actions": []
+  },
+  {
+   "time": 185,
+   "duration": 35,
+   "text": {
+    "translate": "ymondf.cine.cine_receipt.seg.5"
+   },
+   "actions": []
+  },
+  {
+   "time": 220,
+   "duration": 50,
+   "text": {
+    "translate": "ymondf.cine.cine_receipt.url"
+   },
+   "actions": []
+  },
+  {
+   "time": 275,
+   "fade": {
+    "to": 1.0,
+    "ticks": 20
+   },
+   "actions": []
+  }
+ ]
+}

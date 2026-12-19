@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1222,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "那一息静默，和井边月神出来前一模一样。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_01"
+  },
+  {
+   "time": 173,
+   "text": "连空气都不动。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_02"
+  },
+  {
+   "time": 288,
+   "text": "我站着不动，怕惊动什么。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_03"
+  },
+  {
+   "time": 381,
+   "text": "然后风回来了，从四面八方。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_04"
+  },
+  {
+   "time": 509,
+   "text": "风声像很多人在远处说话。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_05"
+  },
+  {
+   "time": 621,
+   "text": "我听不清说的什么，但能听清语气。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_06"
+  },
+  {
+   "time": 749,
+   "text": "语气是着急。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_07"
+  },
+  {
+   "time": 848,
+   "text": "不是要打我。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_08"
+  },
+  {
+   "time": 951,
+   "text": "是要告诉我什么。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_09"
+  },
+  {
+   "time": 1038,
+   "text": "我往风压最弱的方向走，那条路通向谷底。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw28_10"
+  }
+ ]
+}

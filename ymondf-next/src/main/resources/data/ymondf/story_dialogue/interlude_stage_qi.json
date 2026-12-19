@@ -1,0 +1,60 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "speaker_color": -11513734,
+  "nodes": {
+    "n1": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_qi"},
+      "text": {"text": "……来听带子的？坐。这一段，我推给你。"},
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n2"
+    },
+    "n2": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_qi"},
+      "text": {"text": "带、带账来了？"},
+      "voice": "ymondf:tape/zh_cn/tape_03_002",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n3"
+    },
+    "n3": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_qi"},
+      "text": {"text": "好、好。"},
+      "voice": "ymondf:tape/zh_cn/tape_03_006",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n4"
+    },
+    "n4": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_qi"},
+      "text": {"text": "就这些。"},
+      "voice": "ymondf:tape/zh_cn/tape_03_022",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n5"
+    },
+    "n5": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_qi"},
+      "text": {"text": "缸是谁挑满的？"},
+      "voice": "ymondf:tape/zh_cn/tape_03_030",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n6"
+    },
+    "n6": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_qi"},
+      "text": {"text": "……后面就录到水里去了。你接着听，我不打扰。"},
+      "actions": [{"type": "set_flag", "flag": "ymondf:interlude.stage.qi"}],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"}
+    }
+  }
+}

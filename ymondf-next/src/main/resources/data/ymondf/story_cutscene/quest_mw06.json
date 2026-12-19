@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1532,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "面饼是粗面，撒了一层盐，边缘已经硬得像石头。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_01"
+  },
+  {
+   "time": 163,
+   "text": "牙印在右下角，咬得很深。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_02"
+  },
+  {
+   "time": 298,
+   "text": "深到只剩一层皮。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_03"
+  },
+  {
+   "time": 461,
+   "text": "这不是饿的人咬的，这是紧张的人咬的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_04"
+  },
+  {
+   "time": 624,
+   "text": "饿的人会咬一大口，紧张的人会咬一小口，反复咬同一个位置。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_05"
+  },
+  {
+   "time": 874,
+   "text": "我把面饼翻过来，背面也有牙印。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_06"
+  },
+  {
+   "time": 1015,
+   "text": "是同一个人的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_07"
+  },
+  {
+   "time": 1118,
+   "text": "老匠人说这面饼的做法是七十年前的老法子。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_08"
+  },
+  {
+   "time": 1294,
+   "text": "现在没人这么做了。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_09"
+  },
+  {
+   "time": 1371,
+   "text": "他说，所以这不是那七个人带进去的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw06_10"
+  }
+ ]
+}

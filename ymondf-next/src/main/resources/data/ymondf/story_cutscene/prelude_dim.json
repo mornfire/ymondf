@@ -1,0 +1,34 @@
+{
+ "schema": 3,
+ "duration": 234,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 0.5,
+    "ticks": 40
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "duration": 100,
+   "text": {
+    "translate": "ymondf.prelude.line.dim.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/dim_1"
+  },
+  {
+   "time": 194,
+   "fade": {
+    "to": 0.0,
+    "ticks": 40
+   },
+   "actions": []
+  }
+ ]
+}

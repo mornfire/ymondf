@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "duration": 1514,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "门缝里那只眼睛是白的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_01"
+  },
+  {
+   "time": 99,
+   "text": "白得像纸，白得没有瞳孔。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_02"
+  },
+  {
+   "time": 230,
+   "text": "它眨了一下，眨得很慢。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_03"
+  },
+  {
+   "time": 390,
+   "text": "然后门合上了。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_04"
+  },
+  {
+   "time": 544,
+   "text": "我在原地站了很久，等它再开。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_05"
+  },
+  {
+   "time": 736,
+   "text": "没有再开。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_06"
+  },
+  {
+   "time": 839,
+   "text": "我把耳朵贴在石门上，里面是一整片风。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_07"
+  },
+  {
+   "time": 1022,
+   "text": "风声很低，像很多人同时呼吸。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_08"
+  },
+  {
+   "time": 1173,
+   "text": "不是六个人。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_09"
+  },
+  {
+   "time": 1292,
+   "text": "比六个多。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_10"
+  },
+  {
+   "time": 1388,
+   "text": "我把这个记下来，然后离开。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw14_11"
+  }
+ ]
+}

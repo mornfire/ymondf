@@ -1,0 +1,44 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "speaker_color": -11513734,
+  "nodes": {
+    "n1": {
+      "text": {
+        "translate": "ymondf.doc.order.1"
+      },
+      "voice": "ymondf:voice/docorder_1",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n2"
+    },
+    "n2": {
+      "text": {
+        "translate": "ymondf.doc.order.2"
+      },
+      "voice": "ymondf:voice/docorder_2",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n3"
+    },
+    "n3": {
+      "text": {
+        "translate": "ymondf.doc.order.3"
+      },
+      "voice": "ymondf:voice/docorder_3",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    }
+  }
+}

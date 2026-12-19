@@ -1,0 +1,160 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "speaker_color": -11513734,
+  "nodes": {
+    "n1": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.yan"
+      },
+      "text": {
+        "text": "一百二十页残页，你都归了档。"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n2"
+    },
+    "n2": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.yan"
+      },
+      "text": {
+        "text": "都听完了。"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_12_446",
+      "next": "n3"
+    },
+    "n3": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.yan"
+      },
+      "text": {
+        "text": "把带子收好。"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_12_450",
+      "next": "n4"
+    },
+    "n4": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.acolyte_qi"
+      },
+      "text": {
+        "text": "收好了。"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_12_451",
+      "next": "n5"
+    },
+    "n5": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.yan"
+      },
+      "text": {
+        "text": "把灯留着。"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_12_454",
+      "next": "n6"
+    },
+    "n6": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.acolyte_qi"
+      },
+      "text": {
+        "text": "留着。"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_12_455",
+      "next": "n7"
+    },
+    "n7": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.acolyte_qi"
+      },
+      "text": {
+        "text": "给下一个人照路。"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_12_457",
+      "next": "n8"
+    },
+    "n8": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.acolyte_qi"
+      },
+      "text": {
+        "text": "等下一个听见的人。"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_12_465",
+      "next": "n9"
+    },
+    "n9": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.yan"
+      },
+      "text": {
+        "text": "回执页上，“借用期限”那一栏，还空着。"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n10"
+    },
+    "n10": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.yan"
+      },
+      "text": {
+        "text": "……日后再补。去吧。"
+      },
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:interlude.echo.done"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    }
+  }
+}

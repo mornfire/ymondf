@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1506,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "断绳是七股的，每一股都断在同一处。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_01"
+  },
+  {
+   "time": 147,
+   "text": "这不是被扯断的，这是被切断的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_02"
+  },
+  {
+   "time": 278,
+   "text": "切口很齐，像有人用极细的东西一下割断。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_03"
+  },
+  {
+   "time": 438,
+   "text": "我把绳头拿给老匠人看，他看了很久。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_04"
+  },
+  {
+   "time": 589,
+   "text": "他说这绳子用的是井边的水草。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_05"
+  },
+  {
+   "time": 733,
+   "text": "水草一年才长一次，一年只能编两根。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_06"
+  },
+  {
+   "time": 906,
+   "text": "所以这根绳最多一年。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_07"
+  },
+  {
+   "time": 1015,
+   "text": "老匠人说：这不是去年的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_08"
+  },
+  {
+   "time": 1146,
+   "text": "我问他怎么看出来的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_09"
+  },
+  {
+   "time": 1268,
+   "text": "他说水草的纹路会变，这条绳的纹路是十七年前的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw05_10"
+  }
+ ]
+}

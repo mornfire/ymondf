@@ -1,0 +1,9 @@
+{
+  "key.categories.gmld": "GMLD",
+  "key.gmld.quests": "剧情任务",
+  "gmld.quest.title": "任务",
+  "gmld.quest.empty": "暂无任务",
+  "gmld.dialogue.esc": "Esc",
+  "gmld.qte.prompt": "快！",
+  "gmld.qte.mash": "%s  ×%d"
+}

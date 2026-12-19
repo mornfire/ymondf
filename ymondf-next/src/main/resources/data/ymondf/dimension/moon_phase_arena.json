@@ -1,0 +1,21 @@
+{
+  "type": "ymondf:moon_phase_arena",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "layers": [
+        {
+          "block": "minecraft:bedrock",
+          "height": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "height": 112
+        }
+      ],
+      "biome": "minecraft:the_void",
+      "lakes": false,
+      "features": false
+    }
+  }
+}

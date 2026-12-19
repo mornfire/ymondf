@@ -1,0 +1,20 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "pointer_sweep": {
+      "loop": true,
+      "animation_length": 8.0,
+      "bones": {
+        "pointer": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "2.0": [0, 0, 90],
+            "4.0": [0, 0, 180],
+            "6.0": [0, 0, 270],
+            "8.0": [0, 0, 360]
+          }
+        }
+      }
+    }
+  }
+}

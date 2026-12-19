@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "ymondf:block/well_rim_mirrored",
+    "end": "ymondf:block/well_rim_mirrored"
+  }
+}

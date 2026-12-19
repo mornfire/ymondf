@@ -1,0 +1,195 @@
+{
+  "schema": 3,
+  "start": "root",
+  "mode": "ambient",
+  "lock_movement": false,
+  "nodes": {
+    "root": {
+      "speaker": {
+        "translate": "ymondf.npc.c.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.c.root"
+      },
+      "voice": "ymondf:voice/npc_c_1",
+      "actions": [],
+      "options": [
+        {
+          "text": {
+            "translate": "ymondf.npc.c.opt.nails"
+          },
+          "next": "c_nails",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.c.opt.well"
+          },
+          "next": "c_well",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.c.opt.corridor"
+          },
+          "next": "c_corridor",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.c.opt.c_missing"
+          },
+          "next": "c_missing"
+        },
+        {
+          "text": {
+            "translate": "ymondf.npc.c.opt.close"
+          },
+          "actions": []
+        }
+      ]
+    },
+    "c_nails": {
+      "speaker": {
+        "translate": "ymondf.npc.c.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.c.c_nails"
+      },
+      "voice": "ymondf:voice/npc_c_2",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "c_nails_2"
+    },
+    "c_nails_2": {
+      "speaker": {
+        "translate": "ymondf.npc.c.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.c.c_nails_2"
+      },
+      "voice": "ymondf:voice/npc_c_3",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:npc_c_nails"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "c_well": {
+      "speaker": {
+        "translate": "ymondf.npc.c.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.c.c_well"
+      },
+      "voice": "ymondf:voice/npc_c_4",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "c_well_2"
+    },
+    "c_well_2": {
+      "speaker": {
+        "translate": "ymondf.npc.c.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.c.c_well_2"
+      },
+      "voice": "ymondf:voice/npc_c_5",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:npc_c_well"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "c_corridor": {
+      "speaker": {
+        "translate": "ymondf.npc.c.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.c.c_corridor"
+      },
+      "voice": "ymondf:voice/npc_c_6",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "c_corridor_2"
+    },
+    "c_corridor_2": {
+      "speaker": {
+        "translate": "ymondf.npc.c.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.c.c_corridor_2"
+      },
+      "voice": "ymondf:voice/npc_c_7",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:npc_c_corridor"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    },
+    "c_missing": {
+      "speaker": {
+        "translate": "ymondf.npc.c.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.c.c_missing"
+      },
+      "voice": "ymondf:voice/nt_c_missing_1",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "c_missing_2"
+    },
+    "c_missing_2": {
+      "speaker": {
+        "translate": "ymondf.npc.c.name"
+      },
+      "text": {
+        "translate": "ymondf.npc.c.c_missing_2"
+      },
+      "voice": "ymondf:voice/nt_c_missing_2",
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:receipt_half_owned"
+        }
+      ],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "root"
+    }
+  },
+  "speaker_color": -6385736,
+  "portrait": "ymondf:npc_c"
+}

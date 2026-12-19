@@ -1,0 +1,86 @@
+{
+ "schema": 3,
+ "duration": 693,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 1.0,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "fade": {
+    "to": 0.0,
+    "ticks": 30
+   },
+   "actions": []
+  },
+  {
+   "time": 80,
+   "duration": 90,
+   "text": {
+    "translate": "ymondf.cine.cine_door.1"
+   },
+   "voice": "ymondf:voice/cine_cine_door_1",
+   "actions": []
+  },
+  {
+   "time": 186,
+   "duration": 91,
+   "text": {
+    "translate": "ymondf.cine.cine_door.2"
+   },
+   "voice": "ymondf:voice/cine_cine_door_2",
+   "actions": []
+  },
+  {
+   "time": 266,
+   "duration": 103,
+   "text": {
+    "translate": "ymondf.cine.cine_door.3"
+   },
+   "voice": "ymondf:voice/cine_cine_door_3",
+   "actions": []
+  },
+  {
+   "time": 394,
+   "fade": {
+    "to": 1.0,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 434,
+   "duration": 91,
+   "text": {
+    "translate": "ymondf.cine.cine_door.4"
+   },
+   "voice": "ymondf:voice/cine_cine_door_4",
+   "actions": []
+  },
+  {
+   "time": 549,
+   "fade": {
+    "to": 0.0,
+    "ticks": 25
+   },
+   "actions": []
+  },
+  {
+   "time": 589,
+   "duration": 90,
+   "text": {
+    "translate": "ymondf.cine.cine_door.5"
+   },
+   "voice": "ymondf:voice/cine_cine_door_5",
+   "actions": []
+  }
+ ]
+}

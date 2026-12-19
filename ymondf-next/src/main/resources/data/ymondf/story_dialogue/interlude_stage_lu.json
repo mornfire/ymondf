@@ -1,0 +1,60 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "speaker_color": -11513734,
+  "nodes": {
+    "n1": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_lu"},
+      "text": {"text": "灯挪近些。我点页，你听声。"},
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n2"
+    },
+    "n2": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_lu"},
+      "text": {"text": "叮的一声。"},
+      "voice": "ymondf:tape/zh_cn/tape_05_008",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n3"
+    },
+    "n3": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_lu"},
+      "text": {"text": "有了脚步。"},
+      "voice": "ymondf:tape/zh_cn/tape_05_042",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n4"
+    },
+    "n4": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_lu"},
+      "text": {"text": "薄的。轻的。发虚的。"},
+      "voice": "ymondf:tape/zh_cn/tape_05_089",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n5"
+    },
+    "n5": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_lu"},
+      "text": {"text": "他说的每一句，我都记。"},
+      "voice": "ymondf:tape/zh_cn/tape_05_091",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n6"
+    },
+    "n6": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_lu"},
+      "text": {"text": "……廊口静。再往里走，就是廊尾。"},
+      "actions": [{"type": "set_flag", "flag": "ymondf:interlude.stage.lu"}],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"}
+    }
+  }
+}

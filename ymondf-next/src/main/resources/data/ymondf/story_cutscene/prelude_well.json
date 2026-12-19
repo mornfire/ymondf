@@ -1,0 +1,51 @@
+{
+ "schema": 3,
+ "duration": 325,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 0.45,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "duration": 103,
+   "text": {
+    "translate": "ymondf.prelude.line.well.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/well_1"
+  },
+  {
+   "time": 136,
+   "duration": 113,
+   "text": {
+    "translate": "ymondf.prelude.line.well.2"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/well_2"
+  },
+  {
+   "time": 245,
+   "fade": {
+    "to": 1.0,
+    "ticks": 25
+   },
+   "actions": []
+  },
+  {
+   "time": 285,
+   "fade": {
+    "to": 0.0,
+    "ticks": 40
+   },
+   "actions": []
+  }
+ ]
+}

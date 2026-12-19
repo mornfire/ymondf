@@ -1,0 +1,75 @@
+{
+ "schema": 3,
+ "duration": 1789,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "定风珠是十七年前那支七人小队带回来的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_01"
+  },
+  {
+   "time": 189,
+   "text": "他们进谷底，出来一个，带回来一颗珠子。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_02"
+  },
+  {
+   "time": 346,
+   "text": "那个出来的人把珠子交给老守，然后回谷顶门。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_03"
+  },
+  {
+   "time": 541,
+   "text": "老守把珠子藏在井底，藏了十七年。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_04"
+  },
+  {
+   "time": 714,
+   "text": "他说这颗珠子会发热，热的时候代表风在靠近。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_05"
+  },
+  {
+   "time": 916,
+   "text": "我问为什么风认得它。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_06"
+  },
+  {
+   "time": 1025,
+   "text": "他说他不知道，他只知道带珠子的人走得远。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_07"
+  },
+  {
+   "time": 1211,
+   "text": "走过一次风身上的东西，风就记得。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_08"
+  },
+  {
+   "time": 1358,
+   "text": "我问是不是珠子记得。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_09"
+  },
+  {
+   "time": 1477,
+   "text": "他说：不，是那七个人走过的路记得。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_10"
+  },
+  {
+   "time": 1631,
+   "text": "珠子只是路标。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw10_11"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "nodes": {
+    "n1": {
+      "text": {
+        "translate": "ymondf.aside.three.1"
+      },
+      "voice": "ymondf:voice/three_1",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n2"
+    },
+    "n2": {
+      "text": {
+        "translate": "ymondf.aside.three.2"
+      },
+      "voice": "ymondf:voice/three_2",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "ask"
+    },
+    "ask": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.report.ask"
+      },
+      "actions": [],
+      "options": [
+        {
+          "text": {
+            "translate": "ymondf.report.opt.record"
+          },
+          "next": "record",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.report.opt.walk"
+          },
+          "next": "walk",
+          "actions": []
+        },
+        {
+          "text": {
+            "translate": "ymondf.report.opt.tear"
+          },
+          "next": "tear",
+          "actions": []
+        }
+      ]
+    },
+    "record": {
+      "text": {
+        "translate": "ymondf.report.record"
+      },
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:report_recorded"
+        }
+      ],
+      "options": []
+    },
+    "walk": {
+      "text": {
+        "translate": "ymondf.report.walk"
+      },
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:report_walked"
+        }
+      ],
+      "options": []
+    },
+    "tear": {
+      "text": {
+        "translate": "ymondf.report.tear"
+      },
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "ymondf:report_torn"
+        }
+      ],
+      "options": []
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "ymondf:item/moon_phase_disc"
+  },
+  "base": {
+    "parent": "builtin/entity",
+    "textures": {
+      "particle": "ymondf:item/moon_phase_disc"
+    },
+    "display": {
+      "firstperson_righthand": {
+        "rotation": [0, 164, -10],
+        "translation": [-2, 0, 0],
+        "scale": [0.62, 0.62, 0.62]
+      },
+      "thirdperson_righthand": {
+        "rotation": [0, 90, 0],
+        "translation": [0, 2, 0],
+        "scale": [0.68, 0.68, 0.68]
+      },
+      "ground": {
+        "translation": [2, 2, 2],
+        "scale": [0.52, 0.52, 0.52]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "ymondf:item/moon_phase_disc"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+
+# 构建中间文件（tools/build.ps1）
+.tmp/
+*.log
+javac.args
+build_cp.txt
+*.args
+
+# 运行目录
+run/
+run-server/
+logs/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# 系统 / Python
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# 发布件（jar 体积大，不入库；上传到 GitHub Release）
+release/

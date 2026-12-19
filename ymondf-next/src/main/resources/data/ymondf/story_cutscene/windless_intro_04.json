@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3149,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "我回到谷底的时候，风向变了。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_01"
+  },
+  {
+   "time": 116,
+   "text": "原来从谷口往外扯的风，现在从深处往谷口推。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_02"
+  },
+  {
+   "time": 350,
+   "text": "推得很匀，像有人在后面走。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_03"
+  },
+  {
+   "time": 482,
+   "text": "风里有味道，铁锈味，还有水。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_04"
+  },
+  {
+   "time": 639,
+   "text": "这片谷底没有水，也没有铁。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_05"
+  },
+  {
+   "time": 767,
+   "text": "第九根柱子开始响，声音很低，从柱心传出来。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_06"
+  },
+  {
+   "time": 940,
+   "text": "响到第七下的时候，我脚下的沙开始跳。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_07"
+  },
+  {
+   "time": 1091,
+   "text": "沙跳起来，落下去，又跳起来，像有人在地上敲。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_08"
+  },
+  {
+   "time": 1283,
+   "text": "我把背贴在柱子上，柱子在震。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_09"
+  },
+  {
+   "time": 1427,
+   "text": "震感从下往上，像有什么正从地底往上走。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_10"
+  },
+  {
+   "time": 1591,
+   "text": "然后风停了。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_11"
+  },
+  {
+   "time": 1723,
+   "text": "停得很干净，连一粒沙都不动。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_12"
+  },
+  {
+   "time": 1848,
+   "text": "整个谷底像一张被按住的白纸。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_13"
+  },
+  {
+   "time": 1964,
+   "text": "这种安静我见过一次，在井边，月神出来的前一刻。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_14"
+  },
+  {
+   "time": 2144,
+   "text": "我从袋子里摸出定风珠，它在发热。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_15"
+  },
+  {
+   "time": 2295,
+   "text": "热得握不住，只能拿布包着。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_16"
+  },
+  {
+   "time": 2404,
+   "text": "定风珠是给走不动的人用的，现在我得先留着自己用。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_17"
+  },
+  {
+   "time": 2609,
+   "text": "静到第十二息的时候，谷底中间的沙塌下去一块。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_18"
+  },
+  {
+   "time": 2785,
+   "text": "塌下去的地方露出一个圆，圆的边缘很规整。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_19"
+  },
+  {
+   "time": 2936,
+   "text": "圆的中心，气开始转，转得很慢，肉眼能跟上。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_04_20"
+  }
+ ]
+}

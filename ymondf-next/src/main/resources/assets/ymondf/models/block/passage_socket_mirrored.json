@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "ymondf:block/socket_side_mirrored",
+    "end": "ymondf:block/passage_socket_mirrored"
+  }
+}

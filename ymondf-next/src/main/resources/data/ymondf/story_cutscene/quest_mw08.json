@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1498,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "刻痕的方向一致，深浅一致，说明是同一把工具、同一个人。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_01"
+  },
+  {
+   "time": 205,
+   "text": "每根柱子的刻痕有多少道，代表它立了多少年。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_02"
+  },
+  {
+   "time": 378,
+   "text": "第一根有三十一道。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_03"
+  },
+  {
+   "time": 487,
+   "text": "最后一根，也就是第十四根，有十七道。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_04"
+  },
+  {
+   "time": 650,
+   "text": "立柱的顺序不是从谷口往里，是从里往外。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_05"
+  },
+  {
+   "time": 833,
+   "text": "第十四根是最后立的，也是最近的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_06"
+  },
+  {
+   "time": 984,
+   "text": "十七年前。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_07"
+  },
+  {
+   "time": 1074,
+   "text": "和那根绳子的年份对上。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_08"
+  },
+  {
+   "time": 1177,
+   "text": "我问档案员这意味着什么。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_09"
+  },
+  {
+   "time": 1292,
+   "text": "他说：有人在十七年前，回来补过一次。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw08_10"
+  }
+ ]
+}

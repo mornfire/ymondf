@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "ymondf:block/socket_side",
+    "end": "ymondf:block/well_socket"
+  }
+}

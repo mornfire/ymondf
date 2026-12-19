@@ -1,0 +1,249 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.ymondf.acolyte_qi",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 2.3,
+        "visible_bounds_height": 3.3,
+        "visible_bounds_offset": [0, 1, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 0, 0]
+        },
+        {
+          "name": "body",
+          "pivot": [0, 15, 0],
+          "parent": "root",
+          "cubes": [
+            {
+              "origin": [-4, 13, -2.5],
+              "size": [8, 10, 5],
+              "uv": [64, 0]
+            },
+            {
+              "origin": [-5, 13.2, -3.5],
+              "size": [10, 2, 7],
+              "uv": [30, 16]
+            },
+            {
+              "origin": [-1, 3, -4.34],
+              "size": [2, 11, 1],
+              "uv": [116, 0]
+            },
+            {
+              "origin": [-5.5, 20.5, -3],
+              "size": [11, 3, 6],
+              "uv": [0, 25]
+            },
+            {
+              "origin": [-4.5, 11.4, 2.45],
+              "size": [9, 10, 4],
+              "uv": [90, 0]
+            },
+            {
+              "origin": [-3.5, 15.2, 6.1],
+              "size": [7, 4, 1],
+              "uv": [94, 39]
+            },
+            {
+              "origin": [-6.2, 10.1, -3.34],
+              "size": [3, 4, 3],
+              "uv": [106, 32]
+            }
+          ]
+        },
+        {
+          "name": "robe",
+          "pivot": [0, 13, 0],
+          "parent": "root",
+          "cubes": [
+            {
+              "origin": [-3.5, 0, -2.98],
+              "size": [3, 4, 5],
+              "uv": [78, 25]
+            },
+            {
+              "origin": [0.5, 0, -2.98],
+              "size": [3, 4, 5],
+              "uv": [78, 25]
+            },
+            {
+              "origin": [-4.5, 1.5, -3],
+              "size": [9, 3, 6],
+              "uv": [34, 25]
+            },
+            {
+              "origin": [-4.5, 3, -3],
+              "size": [9, 12, 6],
+              "uv": [0, 0]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "pivot": [0, 23, 0],
+          "parent": "body",
+          "cubes": [
+            {
+              "origin": [-4.5, 23, -4],
+              "size": [9, 8, 8],
+              "uv": [30, 0]
+            },
+            {
+              "origin": [-3.5, 24, -4.79],
+              "size": [7, 6, 1],
+              "uv": [106, 25]
+            },
+            {
+              "origin": [-5, 30.1, -4.5],
+              "size": [10, 2, 9],
+              "uv": [90, 14]
+            },
+            {
+              "origin": [-5, 29.8, -6.1],
+              "size": [10, 1, 3],
+              "uv": [62, 40]
+            },
+            {
+              "origin": [-3.5, 32, -3],
+              "size": [7, 1, 6],
+              "uv": [36, 34]
+            },
+            {
+              "origin": [-1, 30.5, -5.26],
+              "size": [2, 2, 1],
+              "pivot": [0, 31.5, -4.76],
+              "rotation": [0, 0, 45],
+              "uv": [110, 39]
+            }
+          ]
+        },
+        {
+          "name": "mouth",
+          "pivot": [0, 25, -4.82],
+          "parent": "head",
+          "cubes": [
+            {
+              "origin": [-1.5, 24.5, -5.37],
+              "size": [3, 1, 1],
+              "uv": [0, 41]
+            }
+          ]
+        },
+        {
+          "name": "arm_right",
+          "pivot": [-6, 22, 0],
+          "parent": "body",
+          "cubes": [
+            {
+              "origin": [-7.5, 15, -2],
+              "size": [3, 7, 4],
+              "uv": [64, 15]
+            }
+          ]
+        },
+        {
+          "name": "fore_right",
+          "pivot": [-6, 15.25, 0],
+          "parent": "arm_right",
+          "cubes": [
+            {
+              "origin": [-7.5, 13.65, -3.45],
+              "size": [3, 3, 4],
+              "uv": [64, 26]
+            },
+            {
+              "origin": [-7, 14.35, -6.43],
+              "size": [2, 2, 3],
+              "uv": [118, 32]
+            }
+          ]
+        },
+        {
+          "name": "arm_left",
+          "pivot": [6, 22, 0],
+          "parent": "body",
+          "cubes": [
+            {
+              "origin": [4.5, 15, -2],
+              "size": [3, 7, 4],
+              "uv": [64, 15]
+            }
+          ]
+        },
+        {
+          "name": "fore_left",
+          "pivot": [6, 15.25, 0],
+          "parent": "arm_left",
+          "cubes": [
+            {
+              "origin": [4.5, 13.65, -3.45],
+              "size": [3, 3, 4],
+              "uv": [64, 26]
+            },
+            {
+              "origin": [5, 14.35, -6.43],
+              "size": [2, 2, 3],
+              "uv": [118, 32]
+            }
+          ]
+        },
+        {
+          "name": "book",
+          "pivot": [6, 14, -6.25],
+          "parent": "fore_left",
+          "cubes": [
+            {
+              "origin": [-4.5, 12.33, -9.6],
+              "size": [12, 1, 6],
+              "uv": [0, 34]
+            },
+            {
+              "origin": [-4, 13.35, -9.1],
+              "size": [11, 1, 5],
+              "uv": [62, 34]
+            }
+          ]
+        },
+        {
+          "name": "stylus",
+          "pivot": [-5.7, 15.4, -6.3],
+          "parent": "fore_right",
+          "cubes": [
+            {
+              "origin": [-6.12, 14.17, -6.8],
+              "size": [1, 8, 1],
+              "pivot": [-5.62, 18.17, -6.3],
+              "rotation": [0, 0, 26],
+              "uv": [102, 25]
+            },
+            {
+              "origin": [-8.47, 20.17, -6.8],
+              "size": [2, 3, 1],
+              "pivot": [-7.47, 21.67, -6.3],
+              "rotation": [0, 0, 26],
+              "uv": [118, 37]
+            }
+          ]
+        },
+        {
+          "name": "ticket",
+          "pivot": [4, 31, 0],
+          "parent": "head",
+          "cubes": [
+            {
+              "origin": [4.45, 25, -2.35],
+              "size": [1, 6, 3],
+              "uv": [94, 25]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

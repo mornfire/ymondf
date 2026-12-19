@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1455,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "从这一刻起，谷底只有一条出路。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_01"
+  },
+  {
+   "time": 128,
+   "text": "不是物理的路。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_02"
+  },
+  {
+   "time": 240,
+   "text": "是它决定的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_03"
+  },
+  {
+   "time": 371,
+   "text": "我把定风珠举起来，珠子是凉的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_04"
+  },
+  {
+   "time": 518,
+   "text": "凉，代表它知道我要来了。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_05"
+  },
+  {
+   "time": 643,
+   "text": "我把刀握紧，十四道蓝纹在光下亮了一下。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_06"
+  },
+  {
+   "time": 848,
+   "text": "第一次感觉到这把刀和我是一起的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_07"
+  },
+  {
+   "time": 1002,
+   "text": "十四根石柱在远处站着，像在等。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_08"
+  },
+  {
+   "time": 1143,
+   "text": "我在心里说：我去填那两个空格。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_09"
+  },
+  {
+   "time": 1319,
+   "text": "然后迈进去。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw36_10"
+  }
+ ]
+}

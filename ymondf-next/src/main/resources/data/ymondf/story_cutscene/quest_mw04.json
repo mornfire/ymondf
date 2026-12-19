@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1635,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "井边有个守夜人，姓氏没人记得，只叫他老守。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_01"
+  },
+  {
+   "time": 205,
+   "text": "他坐在井沿上，脚垂在井口里。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_02"
+  },
+  {
+   "time": 346,
+   "text": "我问月神出来之前那一夜是什么样的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_03"
+  },
+  {
+   "time": 500,
+   "text": "他说那一夜没有风，连树叶都不动。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_04"
+  },
+  {
+   "time": 702,
+   "text": "静得能听见井底的水一滴一滴落。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_05"
+  },
+  {
+   "time": 869,
+   "text": "每一滴都很慢，慢得像在数。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_06"
+  },
+  {
+   "time": 994,
+   "text": "数到第几下的时候他记不清了。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_07"
+  },
+  {
+   "time": 1154,
+   "text": "他说后来他就开始抖，抖到天亮。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_08"
+  },
+  {
+   "time": 1317,
+   "text": "抖停了之后，月神已经站在井口。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_09"
+  },
+  {
+   "time": 1445,
+   "text": "他没有跑，因为跑不动。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw04_10"
+  }
+ ]
+}

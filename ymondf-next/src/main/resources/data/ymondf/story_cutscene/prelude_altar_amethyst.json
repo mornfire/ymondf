@@ -1,0 +1,43 @@
+{
+ "schema": 3,
+ "duration": 336,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 0.3,
+    "ticks": 10
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "duration": 91,
+   "text": {
+    "translate": "ymondf.prelude.line.altar_amethyst.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/altar_amethyst_1"
+  },
+  {
+   "time": 152,
+   "duration": 129,
+   "text": {
+    "translate": "ymondf.prelude.line.altar_amethyst.2"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/altar_amethyst_2"
+  },
+  {
+   "time": 296,
+   "fade": {
+    "to": 0.0,
+    "ticks": 18
+   },
+   "actions": []
+  }
+ ]
+}

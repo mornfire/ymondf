@@ -1,0 +1,42 @@
+{
+ "id": "quest_mw19_talk",
+ "start": "n1",
+ "nodes": {
+  "n1": {
+   "id": "n1",
+   "text": "那七个人的最后一天，你能讲完吗？",
+   "next": "n2",
+   "voice": "ymondf:voice/quest_mw19_talk_01"
+  },
+  "n2": {
+   "id": "n2",
+   "text": "第十七天晚上，六个人停下，林一个人继续往里。",
+   "next": "n3",
+   "voice": "ymondf:voice/quest_mw19_talk_02"
+  },
+  "n3": {
+   "id": "n3",
+   "text": "第二天早上只有林走出来。",
+   "next": "n4",
+   "voice": "ymondf:voice/quest_mw19_talk_03"
+  },
+  "n4": {
+   "id": "n4",
+   "text": "林没有回家，走到谷口把石头顶在门上。",
+   "next": "n5",
+   "voice": "ymondf:voice/quest_mw19_talk_04"
+  },
+  "n5": {
+   "id": "n5",
+   "text": "然后林往谷底走回去。",
+   "next": "n6",
+   "voice": "ymondf:voice/quest_mw19_talk_05"
+  },
+  "n6": {
+   "id": "n6",
+   "text": "再也没有出来。",
+   "next": null,
+   "voice": "ymondf:voice/quest_mw19_talk_06"
+  }
+ }
+}

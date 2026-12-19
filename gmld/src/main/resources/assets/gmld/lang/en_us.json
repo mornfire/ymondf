@@ -1,0 +1,9 @@
+{
+  "key.categories.gmld": "GMLD",
+  "key.gmld.quests": "Story Quests",
+  "gmld.quest.title": "Quests",
+  "gmld.quest.empty": "No quests yet",
+  "gmld.dialogue.esc": "Esc",
+  "gmld.qte.prompt": "Quick!",
+  "gmld.qte.mash": "%s  x%d"
+}

@@ -1,0 +1,193 @@
+{
+  "duration": 720,
+  "lock_movement": true,
+  "letterbox": true,
+  "skippable": true,
+  "music": "minecraft:music.overworld.forest",
+  "camera": [
+    {
+      "time": 0,
+      "position": [0.5, 66.0, 0.5],
+      "yaw": 0.0,
+      "pitch": 10.0,
+      "fov": 70.0,
+      "easing": "linear"
+    },
+    {
+      "time": 60,
+      "position": [4.0, 68.5, -6.0],
+      "look_at": [0.5, 66.0, 0.5],
+      "fov": 58.0,
+      "easing": "ease_in_out"
+    },
+    {
+      "time": 145,
+      "position": [0.5, 66.0, -1.5],
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "fov": 70.0,
+      "easing": "ease_in_out"
+    }
+  ],
+  "events": [
+    {
+      "time": 1,
+      "fade": {
+        "to": 1.0,
+        "ticks": 1
+      }
+    },
+    {
+      "time": 3,
+      "fade": {
+        "to": 0.0,
+        "ticks": 20
+      }
+    },
+    {
+      "time": 8,
+      "sound": {
+        "sound": "minecraft:block.beacon.activate",
+        "volume": 0.8,
+        "pitch": 1.0
+      }
+    },
+    {
+      "time": 25,
+      "text": {
+        "text": "碎片在你掌中苏醒"
+      },
+      "duration": 55
+    },
+    {
+      "time": 90,
+      "text": {
+        "text": "它指向了北方"
+      },
+      "duration": 45,
+      "sound": {
+        "sound": "minecraft:block.note_block.bell",
+        "volume": 1.0,
+        "pitch": 0.8
+      }
+    },
+    {
+      "time": 150,
+      "fade": {
+        "to": 1.0,
+        "ticks": 20
+      }
+    },
+    {
+      "time": 155,
+      "actions": [
+        {
+          "type": "set_flag",
+          "flag": "relic_revealed"
+        }
+      ]
+    },
+    {
+      "time": 176,
+      "player_stand_in": {
+        "hide": true,
+        "keys": [
+          {
+            "time": 0,
+            "offset": [0.0, 0.0, 0.0],
+            "yaw_offset": 0.0,
+            "motion": "idle"
+          },
+          {
+            "time": 30,
+            "offset": [1.5, 0.0, -1.0],
+            "yaw_offset": 45.0,
+            "motion": "walk"
+          },
+          {
+            "time": 60,
+            "offset": [1.5, 0.0, -1.0],
+            "yaw_offset": 90.0,
+            "motion": "wave"
+          }
+        ]
+      }
+    },
+    {
+      "time": 190,
+      "fade": {
+        "to": 0.0,
+        "ticks": 15
+      }
+    },
+    {
+      "time": 200,
+      "qte": {
+        "kind": "key",
+        "key": "key.jump",
+        "duration": 40,
+        "optional": true,
+        "prompt": {
+          "text": "接住碎片"
+        },
+        "on_success": [
+          {
+            "type": "set_flag",
+            "flag": "relic_caught"
+          }
+        ],
+        "on_fail": [
+          {
+            "type": "set_flag",
+            "flag": "relic_dropped"
+          }
+        ]
+      }
+    },
+    {
+      "time": 260,
+      "player_stand_in": {
+        "hide": false
+      }
+    },
+    {
+      "time": 280,
+      "text": {
+        "text": "你收好了它"
+      },
+      "duration": 60
+    }
+  ],
+  "credits": {
+    "start": 420,
+    "duration": 280,
+    "speed_up": true,
+    "lines": [
+      {
+        "text": "GMLD",
+        "scale": 2.0,
+        "gap": 30,
+        "color": 16764057
+      },
+      {
+        "text": "叙事前置库",
+        "gap": 40
+      },
+      {
+        "text": "状态层  任务层  对话层  演出层",
+        "gap": 60
+      },
+      {
+        "text": "GMLD 2.0.0",
+        "gap": 10,
+        "color": 11184810
+      },
+      {
+        "text": "感谢游玩",
+        "scale": 1.5,
+        "gap": 0,
+        "color": 16764057
+      }
+    ]
+  }
+}

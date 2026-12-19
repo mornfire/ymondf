@@ -1,0 +1,27 @@
+{
+ "schema": 3,
+ "duration": 203,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "duration": 97,
+   "text": {
+    "translate": "ymondf.prelude.line.ruin_light.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/ruin_light_1"
+  },
+  {
+   "time": 93,
+   "duration": 75,
+   "text": {
+    "translate": "ymondf.prelude.line.ruin_light.2"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/ruin_light_2"
+  }
+ ]
+}

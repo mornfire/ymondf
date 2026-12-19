@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1987,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "造场人是个旧说法，指在某个地方造出格局的人。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_01"
+  },
+  {
+   "time": 218,
+   "text": "档案员说这个说法他只在两份古卷里见过。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_02"
+  },
+  {
+   "time": 394,
+   "text": "两份古卷都提到「造场」，但都没写名字。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_03"
+  },
+  {
+   "time": 561,
+   "text": "其中一份写着：造场人不留名，因为留下名字会被找到。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_04"
+  },
+  {
+   "time": 814,
+   "text": "另一份写着：造场人会留下一样信物，信物比名字更难造假。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_05"
+  },
+  {
+   "time": 1086,
+   "text": "我问信物是什么。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_06"
+  },
+  {
+   "time": 1192,
+   "text": "档案员说古卷没说，但描述了形状：圆的，中间有一道横。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_07"
+  },
+  {
+   "time": 1419,
+   "text": "我把定风珠拿出来，圆的，中间有一道横。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_08"
+  },
+  {
+   "time": 1592,
+   "text": "档案员看着定风珠，没有说话。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_09"
+  },
+  {
+   "time": 1752,
+   "text": "过了很久他说：那你要小心，它会认得你。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw09_10"
+  }
+ ]
+}

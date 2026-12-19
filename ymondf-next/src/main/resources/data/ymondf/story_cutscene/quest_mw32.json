@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1267,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "它记得所有从它身上走过去的东西。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_01"
+  },
+  {
+   "time": 135,
+   "text": "这是那块石头上的第二行。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_02"
+  },
+  {
+   "time": 247,
+   "text": "我反复想这一句。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_03"
+  },
+  {
+   "time": 362,
+   "text": "走过去，不是路过，是穿过。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_04"
+  },
+  {
+   "time": 484,
+   "text": "所以那七个人穿过它一次。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_05"
+  },
+  {
+   "time": 593,
+   "text": "所以它记得他们。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_06"
+  },
+  {
+   "time": 702,
+   "text": "所以我走进去，它也会记得我。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_07"
+  },
+  {
+   "time": 862,
+   "text": "档案员说：那你最好不要留。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_08"
+  },
+  {
+   "time": 993,
+   "text": "我说：我不留。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_09"
+  },
+  {
+   "time": 1102,
+   "text": "他说：那你要走完。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw32_10"
+  }
+ ]
+}

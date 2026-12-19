@@ -1,0 +1,11 @@
+{
+  "vertex": "ymondf:tornado_upsample",
+  "fragment": "ymondf:tornado_upsample",
+  "samplers": [
+    { "name": "SourceSampler" }
+  ],
+  "attributes": [ "Position" ],
+  "uniforms": [
+    { "name": "ScreenSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] }
+  ]
+}

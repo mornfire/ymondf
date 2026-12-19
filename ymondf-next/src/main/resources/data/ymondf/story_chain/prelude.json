@@ -1,0 +1,1737 @@
+{
+  "id": "ymondf:prelude",
+  "nodes": [
+    {
+      "id": "moonring",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.moonring",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "night"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.moonring"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_moonring"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_breath",
+          "volume": 0.7,
+          "pitch": 0.9,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "station_a",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.station_a",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "near",
+          "radius": 24,
+          "site": "station_a"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.station_a"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_station_a"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_rumble",
+          "volume": 0.6,
+          "pitch": 0.9,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "station_b",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.station_b",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "near",
+          "radius": 24,
+          "site": "station_b"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.station_b"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_station_b"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_breath",
+          "volume": 0.6,
+          "pitch": 0.9,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "station_c",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.station_c",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "near",
+          "radius": 24,
+          "site": "station_c"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.station_c"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_station_c"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_tinnitus",
+          "volume": 0.5,
+          "pitch": 1.0,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.join",
+          "value": false
+        },
+        {
+          "type": "pages",
+          "count": 5
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.join"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_join"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_joined"
+        },
+        {
+          "type": "map",
+          "x": 420,
+          "z": -380,
+          "scale": 1
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_whisper",
+          "volume": 0.6,
+          "pitch": 0.95,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "corridor",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.corridor",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "sanity",
+          "max": 45
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.corridor"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_corridor"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_corridor"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_whisper",
+          "volume": 0.7,
+          "pitch": 0.85,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "false_descent",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.false_descent",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "sanity",
+          "max": 20
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.false_descent"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_false_descent"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_false_descent"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_rumble",
+          "volume": 0.9,
+          "pitch": 0.7,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "well",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.well",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "night"
+        },
+        {
+          "type": "look",
+          "minPitch": 25.0
+        },
+        {
+          "type": "near",
+          "radius": 64,
+          "site": "well"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.well"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_well"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_well"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_tinnitus",
+          "volume": 0.5,
+          "pitch": 1.0,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "three_reports",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.three_reports",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:npc_a_corridor"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:npc_b_corridor"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:npc_c_corridor"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.three_reports"
+        },
+        {
+          "type": "dialogue",
+          "id": "prelude_aside_three"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_whisper",
+          "volume": 0.5,
+          "pitch": 0.9,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "whisper_early",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.whisper_early",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "sanity",
+          "max": 60
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.whisper_early"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_whisper",
+          "volume": 0.6,
+          "pitch": 0.9,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "edge_shadow",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.edge_shadow",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "sanity",
+          "max": 75
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.edge_shadow"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_edge_shadow"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_tinnitus",
+          "volume": 0.5,
+          "pitch": 1.0,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "bed_foot",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.bed_foot",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_dream"
+        },
+        {
+          "type": "night",
+          "value": false
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.bed_foot"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_bed_foot"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_breath",
+          "volume": 0.4,
+          "pitch": 1.0,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "ruin_light",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.ruin_light",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "near",
+          "radius": 40,
+          "site": "station_a"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.ruin_light"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_ruin_light"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_whisper",
+          "volume": 0.5,
+          "pitch": 0.9,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "roof_figure",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.roof_figure",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "near",
+          "radius": 24,
+          "site": "station_b"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.roof_figure"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_roof_figure"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_rumble",
+          "volume": 0.4,
+          "pitch": 0.8,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "wall_marks",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.wall_marks",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "near",
+          "radius": 24,
+          "site": "station_c"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.wall_marks"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_wall_marks"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_tinnitus",
+          "volume": 0.3,
+          "pitch": 1.2,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "moon_gaze",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.moon_gaze",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "night"
+        },
+        {
+          "type": "sanity",
+          "max": 70
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.moon_gaze"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_moon_gaze"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_breath",
+          "volume": 0.5,
+          "pitch": 0.9,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "shard_bind",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.shard_bind",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_well"
+        },
+        {
+          "type": "night"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.shard_bind"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_shard_bind"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_whisper",
+          "volume": 0.6,
+          "pitch": 0.85,
+          "notify": true
+        }
+      ]
+    },
+    {
+      "id": "aside_door",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.aside_door",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "night",
+          "value": false
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.aside_door"
+        },
+        {
+          "type": "dialogue",
+          "id": "prelude_aside_door"
+        }
+      ]
+    },
+    {
+      "id": "aside_paper",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.aside_paper",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "near",
+          "radius": 40,
+          "site": "station_a"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.aside_paper"
+        },
+        {
+          "type": "dialogue",
+          "id": "prelude_aside_paper"
+        }
+      ]
+    },
+    {
+      "id": "aside_count",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.aside_count",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "sanity",
+          "max": 80
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.aside_count"
+        },
+        {
+          "type": "dialogue",
+          "id": "prelude_aside_count"
+        }
+      ]
+    },
+    {
+      "id": "aside_well",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.aside_well",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "near",
+          "radius": 64,
+          "site": "well"
+        },
+        {
+          "type": "night",
+          "value": false
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.aside_well"
+        },
+        {
+          "type": "dialogue",
+          "id": "prelude_aside_well"
+        }
+      ]
+    },
+    {
+      "id": "sanity_rise",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.sanity_rise",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_false_descent"
+        },
+        {
+          "type": "sanity",
+          "min": 80
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.sanity_rise"
+        },
+        {
+          "type": "cutscene",
+          "id": "prelude_sanity_rise"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_01",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_01",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:windless_intro_ready"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_01"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_01"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_02",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_02",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_01"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_02"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_02"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_03",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_03",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_02"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_03"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_03"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_04",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_04",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_03"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_04"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_04"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_05",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_05",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_04"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_05"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_05"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_06",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_06",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_05"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_06"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_06"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_07",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_07",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_06"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_07"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_07"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_08",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_08",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_07"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_08"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_08"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_09",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_09",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_08"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_09"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_09"
+        }
+      ]
+    },
+    {
+      "id": "windless_intro_10",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_10",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_09"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_intro_10"
+        },
+        {
+          "type": "cutscene",
+          "id": "windless_intro_10"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw01",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw01",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.moonring"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.moon_gaze"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:prelude_mutation"
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:moon_first_defeated"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw01"
+        },
+        {
+          "type": "quest",
+          "id": "mw_01"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw01"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw02",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw02",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_01"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw02"
+        },
+        {
+          "type": "quest",
+          "id": "mw_02"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw02"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw03",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw03",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_02"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw03"
+        },
+        {
+          "type": "quest",
+          "id": "mw_03"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw03"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw04",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw04",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_03"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw04"
+        },
+        {
+          "type": "quest",
+          "id": "mw_04"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw04"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw05",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw05",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_04"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw05"
+        },
+        {
+          "type": "quest",
+          "id": "mw_05"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw05"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw06",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw06",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_05"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw06"
+        },
+        {
+          "type": "quest",
+          "id": "mw_06"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw06"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw08",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw08",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_07"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw08"
+        },
+        {
+          "type": "quest",
+          "id": "mw_08"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw08"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw10",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw10",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_09"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw10"
+        },
+        {
+          "type": "quest",
+          "id": "mw_10"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw10"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw12",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw12",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_11"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw12"
+        },
+        {
+          "type": "quest",
+          "id": "mw_12"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw12"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw14",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw14",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_13"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw14"
+        },
+        {
+          "type": "quest",
+          "id": "mw_14"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw14"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw16",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw16",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_15"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw16"
+        },
+        {
+          "type": "quest",
+          "id": "mw_16"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw16"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw18",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw18",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_17"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw18"
+        },
+        {
+          "type": "quest",
+          "id": "mw_18"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw18"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw19",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw19",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_18"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw19"
+        },
+        {
+          "type": "quest",
+          "id": "mw_19"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw19"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw22",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw22",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_21"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw22"
+        },
+        {
+          "type": "quest",
+          "id": "mw_22"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw22"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw28",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw28",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_27"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw28"
+        },
+        {
+          "type": "quest",
+          "id": "mw_28"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw28"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw32",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw32",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_31"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw32"
+        },
+        {
+          "type": "quest",
+          "id": "mw_32"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw32"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw36",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw36",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_35"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw36"
+        },
+        {
+          "type": "quest",
+          "id": "mw_36"
+        },
+        {
+          "type": "cutscene",
+          "id": "quest_mw36"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw07_talk",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw07_talk",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_06"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw07_talk"
+        },
+        {
+          "type": "quest",
+          "id": "mw_07"
+        },
+        {
+          "type": "dialogue",
+          "id": "quest_mw07_talk"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw09_talk",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw09_talk",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_08"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw09_talk"
+        },
+        {
+          "type": "quest",
+          "id": "mw_09"
+        },
+        {
+          "type": "dialogue",
+          "id": "quest_mw09_talk"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw19_talk",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw19_talk",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_18"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw19_talk"
+        },
+        {
+          "type": "quest",
+          "id": "mw_19"
+        },
+        {
+          "type": "dialogue",
+          "id": "quest_mw19_talk"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw24_talk",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw24_talk",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_23"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw24_talk"
+        },
+        {
+          "type": "dialogue",
+          "id": "quest_mw24_talk"
+        }
+      ]
+    },
+    {
+      "id": "quest_mw32_talk",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw32_talk",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:quest.mw_31"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.quest_mw32_talk"
+        },
+        {
+          "type": "quest",
+          "id": "mw_32"
+        },
+        {
+          "type": "dialogue",
+          "id": "quest_mw32_talk"
+        }
+      ]
+    },
+    {
+      "id": "windless_call",
+      "after": [],
+      "when": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_call",
+          "value": false
+        },
+        {
+          "type": "flag",
+          "key": "ymondf:node.moon_gaze"
+        }
+      ],
+      "then": [
+        {
+          "type": "flag",
+          "key": "ymondf:node.windless_call"
+        },
+        {
+          "type": "message",
+          "key": "ymondf.windless.call"
+        },
+        {
+          "type": "sound",
+          "sound": "ymondf:prelude_breath",
+          "volume": 0.6,
+          "pitch": 0.7,
+          "notify": false
+        }
+      ]
+    }
+  ]
+}

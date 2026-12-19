@@ -1,0 +1,69 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+logoFile="logo.png"
+displayURL="https://github.com/mornfire/ymondf"
+issueTrackerURL="https://github.com/mornfire/ymondf/issues"
+description='''
+Ymondf is a narrative adventure mod for Minecraft 1.21.1. The player explores a canyon valley
+where records are kept of events that were never meant to be written down: collectible pages,
+a dossier that updates itself, three observation stations, a sanity system, and two boss
+encounters — the Moon God and the Windless.
+
+This release contains the prelude, the first sephirah of a ten-part structure.
+
+Website: https://www.mornfrost.cn
+
+Requirements: NeoForge 21.1, General Masterful Dialogue Library 1.0.0 or later, GeckoLib 4.7 or later.
+
+Ymondf 是面向 Minecraft 1.21.1 的叙事冒险模组。玩家在谷地中探索一套为「不该被记录之事」留档的体系：
+可收集的残页、会自行增补的档案袋、三座观测站、理智系统，以及两场首领战——月神与无风。
+
+本版本为序章，十部结构中的第一质点。
+
+前置要求：NeoForge 21.1、General Masterful Dialogue Library 1.0.0 及以上、GeckoLib 4.7 及以上。
+
+鸣谢:Dragon_ye，fff136，FrostToFire，FlameBlingStar，Littleskin
+音乐 · 音效鸣谢:Frostbound Archive
+配音:mornfrost 旁白，Mornfire 站点记录，FlameBlingStar 走廊台词
+英文配音:Mark Shetile，Matthocles Lintedan，Seamark Daniel
+韩文配音:림숙연，이성휴，김사림
+日文配音:高撤明銅，临潼エル，紅本林三
+繁体中文配音:輝臨幣，程錦時，王思遠
+
+感谢游玩。Thanks for playing.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="gmld"
+    type="required"
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="geckolib"
+    type="required"
+    versionRange="[4.7,)"
+    ordering="AFTER"
+    side="BOTH"

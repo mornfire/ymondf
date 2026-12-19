@@ -1,0 +1,128 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "speaker_color": -11513734,
+  "nodes": {
+    "n1": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.06.1"
+      },
+      "voice": "ymondf:voice/interlude_06_1",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n2"
+    },
+    "n2": {
+      "speaker": {
+        "translate": "ymondf.npc.b.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.06.2"
+      },
+      "voice": "ymondf:voice/interlude_06_2",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n3"
+    },
+    "n3": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.06.3"
+      },
+      "voice": "ymondf:voice/interlude_06_3",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n4"
+    },
+    "n4": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.06.4"
+      },
+      "voice": "ymondf:voice/interlude_06_4",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n5"
+    },
+    "n5": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.06.5"
+      },
+      "voice": "ymondf:voice/interlude_06_5",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n6"
+    },
+    "n6": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.06.6"
+      },
+      "voice": "ymondf:voice/interlude_06_6",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n7"
+    },
+    "n7": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.06.7"
+      },
+      "voice": "ymondf:voice/interlude_06_7",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n8"
+    },
+    "n8": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.06.8"
+      },
+      "voice": "ymondf:voice/interlude_06_8",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    }
+  }
+}

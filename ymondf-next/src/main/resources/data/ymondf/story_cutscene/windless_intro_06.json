@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3228,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "它停在十一步之外，正好是一段绳子的长度。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_01"
+  },
+  {
+   "time": 167,
+   "text": "我数过那截断绳，七步半，双起来就是十五步。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_02"
+  },
+  {
+   "time": 343,
+   "text": "现在它停的位置比那个短。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_03"
+  },
+  {
+   "time": 497,
+   "text": "我往前走，它不跟；我停下来，它就往前挪一指。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_04"
+  },
+  {
+   "time": 680,
+   "text": "这不是追，这是量。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_05"
+  },
+  {
+   "time": 802,
+   "text": "我把定风珠举高，它的轮廓晃了一下，像被光刺到。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_06"
+  },
+  {
+   "time": 982,
+   "text": "珠子更烫了，布开始冒烟。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_07"
+  },
+  {
+   "time": 1133,
+   "text": "它退开半步，沙在它脚下滑出一道弧。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_08"
+  },
+  {
+   "time": 1306,
+   "text": "我明白了一件事：它怕的不是刀，是这颗珠子。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_09"
+  },
+  {
+   "time": 1470,
+   "text": "珠子是从井底带出来的，井底的月亮是我杀的第一样东西。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_10"
+  },
+  {
+   "time": 1733,
+   "text": "原来有些东西会记住谁动过手。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_11"
+  },
+  {
+   "time": 1906,
+   "text": "第十二根柱子旁边有一条裂缝，缝里有水。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_12"
+  },
+  {
+   "time": 2076,
+   "text": "水很浅，只够映出一个人的脸。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_13"
+  },
+  {
+   "time": 2204,
+   "text": "我蹲下去看，水里的我没有动。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_14"
+  },
+  {
+   "time": 2339,
+   "text": "水面上的我也没有动，但风在吹。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_15"
+  },
+  {
+   "time": 2525,
+   "text": "我伸手去碰水面，水底下一只手抬起来。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_16"
+  },
+  {
+   "time": 2663,
+   "text": "我缩手，那只手也缩回去。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_17"
+  },
+  {
+   "time": 2804,
+   "text": "是影子，不是手，迟了半息。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_18"
+  },
+  {
+   "time": 2916,
+   "text": "半息的迟，快得像心跳，慢得像石头落地。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_19"
+  },
+  {
+   "time": 3086,
+   "text": "我站起来，决定不再看水。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_06_20"
+  }
+ ]
+}

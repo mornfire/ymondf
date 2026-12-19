@@ -1,0 +1,60 @@
+{
+  "schema": 3,
+  "start": "n0",
+  "lock_movement": false,
+  "placement": "bottom",
+  "text_speed": 1,
+  "nodes": {
+    "n0": {
+      "text": {
+        "translate": "ymondf.tutorial.1"
+      },
+      "actions": [],
+      "options": [],
+      "next": "n1",
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    },
+    "n1": {
+      "text": {
+        "translate": "ymondf.tutorial.2"
+      },
+      "actions": [],
+      "options": [],
+      "next": "n2",
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    },
+    "n2": {
+      "text": {
+        "translate": "ymondf.tutorial.3"
+      },
+      "actions": [],
+      "options": [],
+      "next": "n3",
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    },
+    "n3": {
+      "text": {
+        "translate": "ymondf.tutorial.4"
+      },
+      "actions": [],
+      "options": [],
+      "next": "n4",
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    },
+    "n4": {
+      "text": {
+        "translate": "ymondf.tutorial.5"
+      },
+      "actions": [],
+      "options": []
+    }
+  }
+}

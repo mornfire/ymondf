@@ -1,0 +1,523 @@
+{
+ "id": "moon_to_windless",
+ "quests": [
+  {
+   "id": "mw_01",
+   "type": "cinematic",
+   "title": "余波",
+   "objective": "月神倒下后，先去看看那片废墟。",
+   "requires": [],
+   "flags": [
+    "ymondf:quest.mw_01"
+   ],
+   "phase": 1
+  },
+  {
+   "id": "mw_02",
+   "type": "cinematic",
+   "title": "档案员的回执",
+   "objective": "把三份报告交到档案员手里。",
+   "requires": [
+    "ymondf:quest.mw_01"
+   ],
+   "flags": [
+    "ymondf:quest.mw_02"
+   ],
+   "phase": 2
+  },
+  {
+   "id": "mw_03",
+   "type": "cinematic",
+   "title": "夜行者的记录",
+   "objective": "听夜行者讲述他看见的那段风。",
+   "requires": [
+    "ymondf:quest.mw_02"
+   ],
+   "flags": [
+    "ymondf:quest.mw_03"
+   ],
+   "phase": 3
+  },
+  {
+   "id": "mw_04",
+   "type": "cinematic",
+   "title": "老井的守夜人",
+   "objective": "到井边找守夜人，问他月神之前那一夜发生了什么。",
+   "requires": [
+    "ymondf:quest.mw_03"
+   ],
+   "flags": [
+    "ymondf:quest.mw_04"
+   ],
+   "phase": 4
+  },
+  {
+   "id": "mw_05",
+   "type": "cinematic",
+   "title": "断绳的来历",
+   "objective": "查清那截断绳是怎么到井底的。",
+   "requires": [
+    "ymondf:quest.mw_04"
+   ],
+   "flags": [
+    "ymondf:quest.mw_05"
+   ],
+   "phase": 5
+  },
+  {
+   "id": "mw_06",
+   "type": "cinematic",
+   "title": "面饼上的牙印",
+   "objective": "那片干面饼的牙印，是谁留下的。",
+   "requires": [
+    "ymondf:quest.mw_05"
+   ],
+   "flags": [
+    "ymondf:quest.mw_06"
+   ],
+   "phase": 6
+  },
+  {
+   "id": "mw_07",
+   "type": "dialogue",
+   "title": "顶门的石头",
+   "objective": "跟档案员讨论顶门那块石头有多重。",
+   "requires": [
+    "ymondf:quest.mw_06"
+   ],
+   "flags": [
+    "ymondf:quest.mw_07"
+   ],
+   "phase": 7
+  },
+  {
+   "id": "mw_08",
+   "type": "cinematic",
+   "title": "十四根柱的年份",
+   "objective": "从刻痕判断石柱立了多少年。",
+   "requires": [
+    "ymondf:quest.mw_07"
+   ],
+   "flags": [
+    "ymondf:quest.mw_08"
+   ],
+   "phase": 8
+  },
+  {
+   "id": "mw_09",
+   "type": "dialogue",
+   "title": "造场人的名字",
+   "objective": "问档案员是否听过「造场人」这个说法。",
+   "requires": [
+    "ymondf:quest.mw_08"
+   ],
+   "flags": [
+    "ymondf:quest.mw_09"
+   ],
+   "phase": 9
+  },
+  {
+   "id": "mw_10",
+   "type": "cinematic",
+   "title": "定风珠的来历",
+   "objective": "搞清定风珠是从哪来的，为什么风认得它。",
+   "requires": [
+    "ymondf:quest.mw_09"
+   ],
+   "flags": [
+    "ymondf:quest.mw_10"
+   ],
+   "phase": 10
+  },
+  {
+   "id": "mw_11",
+   "type": "fetch",
+   "title": "给档案室带三份笔记",
+   "objective": "把三份笔记送到档案室第二排书架。",
+   "requires": [
+    "ymondf:quest.mw_10"
+   ],
+   "flags": [
+    "ymondf:quest.mw_11"
+   ],
+   "phase": 11
+  },
+  {
+   "id": "mw_12",
+   "type": "cinematic",
+   "title": "风向标为何不转",
+   "objective": "看那根风向标，找出它不转的原因。",
+   "requires": [
+    "ymondf:quest.mw_11"
+   ],
+   "flags": [
+    "ymondf:quest.mw_12"
+   ],
+   "phase": 12
+  },
+  {
+   "id": "mw_13",
+   "type": "fetch",
+   "title": "找回前一队的营地遗留",
+   "objective": "去旧营地拿回那把没生锈的短刀。",
+   "requires": [
+    "ymondf:quest.mw_12"
+   ],
+   "flags": [
+    "ymondf:quest.mw_13"
+   ],
+   "phase": 13
+  },
+  {
+   "id": "mw_14",
+   "type": "cinematic",
+   "title": "白眼睛",
+   "objective": "记下门缝里那只白眼睛的位置。",
+   "requires": [
+    "ymondf:quest.mw_13"
+   ],
+   "flags": [
+    "ymondf:quest.mw_14"
+   ],
+   "phase": 14
+  },
+  {
+   "id": "mw_15",
+   "type": "fetch",
+   "title": "收集定风珠需要的材料",
+   "objective": "凑齐三样材料，让定风珠再顶住一次。",
+   "requires": [
+    "ymondf:quest.mw_14"
+   ],
+   "flags": [
+    "ymondf:quest.mw_15"
+   ],
+   "phase": 15
+  },
+  {
+   "id": "mw_16",
+   "type": "cinematic",
+   "title": "蓝色细纹",
+   "objective": "刀身上的蓝纹，是从什么时候出现的。",
+   "requires": [
+    "ymondf:quest.mw_15"
+   ],
+   "flags": [
+    "ymondf:quest.mw_16"
+   ],
+   "phase": 16
+  },
+  {
+   "id": "mw_17",
+   "type": "fetch",
+   "title": "把断绳送去修复",
+   "objective": "把断绳交给井边的老匠人。",
+   "requires": [
+    "ymondf:quest.mw_16"
+   ],
+   "flags": [
+    "ymondf:quest.mw_17"
+   ],
+   "phase": 17
+  },
+  {
+   "id": "mw_18",
+   "type": "cinematic",
+   "title": "水洼里的慢半拍",
+   "objective": "那半拍迟滞，是影子还是别的。",
+   "requires": [
+    "ymondf:quest.mw_17"
+   ],
+   "flags": [
+    "ymondf:quest.mw_18"
+   ],
+   "phase": 18
+  },
+  {
+   "id": "mw_19",
+   "type": "dialogue",
+   "title": "七人小队的最后一天",
+   "objective": "听夜行者讲完那七个人的最后一天。",
+   "requires": [
+    "ymondf:quest.mw_18"
+   ],
+   "flags": [
+    "ymondf:quest.mw_19"
+   ],
+   "phase": 19
+  },
+  {
+   "id": "mw_20",
+   "type": "fetch",
+   "title": "取回岩壁上的刻字拓片",
+   "objective": "把十四根柱的刻字拓下来带回去。",
+   "requires": [
+    "ymondf:quest.mw_19"
+   ],
+   "flags": [
+    "ymondf:quest.mw_20"
+   ],
+   "phase": 20
+  },
+  {
+   "id": "mw_21",
+   "type": "combat",
+   "title": "清理谷口的沙兵",
+   "objective": "谷口聚了一群沙兵，清掉它们。",
+   "requires": [
+    "ymondf:quest.mw_20"
+   ],
+   "flags": [
+    "ymondf:quest.mw_21"
+   ],
+   "phase": 21
+  },
+  {
+   "id": "mw_22",
+   "type": "cinematic",
+   "title": "唯一出来的人",
+   "objective": "找出那唯一活着走出谷底的人。",
+   "requires": [
+    "ymondf:quest.mw_21"
+   ],
+   "flags": [
+    "ymondf:quest.mw_22"
+   ],
+   "phase": 22
+  },
+  {
+   "id": "mw_23",
+   "type": "combat",
+   "title": "击退风蚀的影子",
+   "objective": "影子会模仿你的动作，打退它们。",
+   "requires": [
+    "ymondf:quest.mw_22"
+   ],
+   "flags": [
+    "ymondf:quest.mw_23"
+   ],
+   "phase": 23
+  },
+  {
+   "id": "mw_24",
+   "type": "fetch",
+   "title": "带一块铁锈石回去",
+   "objective": "风里那股铁锈味，找一块带铁锈的石头回来比对。",
+   "requires": [
+    "ymondf:quest.mw_23"
+   ],
+   "flags": [
+    "ymondf:quest.mw_24"
+   ],
+   "phase": 24
+  },
+  {
+   "id": "mw_25",
+   "type": "combat",
+   "title": "打散第一道风墙",
+   "objective": "第一道风墙压过来了，用定风珠顶开。",
+   "requires": [
+    "ymondf:quest.mw_24"
+   ],
+   "flags": [
+    "ymondf:quest.mw_25"
+   ],
+   "phase": 25
+  },
+  {
+   "id": "mw_26",
+   "type": "fetch",
+   "title": "送一份口信给井边守夜人",
+   "objective": "把口信带到井边，别让第二个人听见。",
+   "requires": [
+    "ymondf:quest.mw_25"
+   ],
+   "flags": [
+    "ymondf:quest.mw_26"
+   ],
+   "phase": 26
+  },
+  {
+   "id": "mw_27",
+   "type": "combat",
+   "title": "压制石柱里的回响",
+   "objective": "十四根石柱同时响起来，压下它们。",
+   "requires": [
+    "ymondf:quest.mw_26"
+   ],
+   "flags": [
+    "ymondf:quest.mw_27"
+   ],
+   "phase": 27
+  },
+  {
+   "id": "mw_28",
+   "type": "cinematic",
+   "title": "沉默的那一息",
+   "objective": "那一息静默，和井边月神出来前一模一样。",
+   "requires": [
+    "ymondf:quest.mw_27"
+   ],
+   "flags": [
+    "ymondf:quest.mw_28"
+   ],
+   "phase": 28
+  },
+  {
+   "id": "mw_29",
+   "type": "combat",
+   "title": "击退白眼睛的守卫",
+   "objective": "白眼睛身边的守卫，打退它们。",
+   "requires": [
+    "ymondf:quest.mw_28"
+   ],
+   "flags": [
+    "ymondf:quest.mw_29"
+   ],
+   "phase": 29
+  },
+  {
+   "id": "mw_30",
+   "type": "fetch",
+   "title": "找回被风吹走的记录本",
+   "objective": "那本记录被风吹走了，找回来。",
+   "requires": [
+    "ymondf:quest.mw_29"
+   ],
+   "flags": [
+    "ymondf:quest.mw_30"
+   ],
+   "phase": 30
+  },
+  {
+   "id": "mw_31",
+   "type": "combat",
+   "title": "粉碎沙堆里的傀儡",
+   "objective": "沙堆里埋着傀儡，把它们清干净。",
+   "requires": [
+    "ymondf:quest.mw_30"
+   ],
+   "flags": [
+    "ymondf:quest.mw_31"
+   ],
+   "phase": 31
+  },
+  {
+   "id": "mw_32",
+   "type": "dialogue",
+   "title": "风的记忆",
+   "objective": "跟档案员说说那句「它记得所有从它身上走过去的东西」。",
+   "requires": [
+    "ymondf:quest.mw_31"
+   ],
+   "flags": [
+    "ymondf:quest.mw_32"
+   ],
+   "phase": 32
+  },
+  {
+   "id": "mw_33",
+   "type": "combat",
+   "title": "穿过弹幕墙",
+   "objective": "千片风刃扫过来，找缝穿过去。",
+   "requires": [
+    "ymondf:quest.mw_32"
+   ],
+   "flags": [
+    "ymondf:quest.mw_33"
+   ],
+   "phase": 33
+  },
+  {
+   "id": "mw_34",
+   "type": "fetch",
+   "title": "收集峡谷里的风蚀石",
+   "objective": "风蚀石是引路的，捡够五块。",
+   "requires": [
+    "ymondf:quest.mw_33"
+   ],
+   "flags": [
+    "ymondf:quest.mw_34"
+   ],
+   "phase": 34
+  },
+  {
+   "id": "mw_35",
+   "type": "combat",
+   "title": "对抗逆风的猎手",
+   "objective": "猎手追着你跑，别被它围住。",
+   "requires": [
+    "ymondf:quest.mw_34"
+   ],
+   "flags": [
+    "ymondf:quest.mw_35"
+   ],
+   "phase": 35
+  },
+  {
+   "id": "mw_36",
+   "type": "cinematic",
+   "title": "走进谷底",
+   "objective": "从这一刻起，谷底只有一条出路。",
+   "requires": [
+    "ymondf:quest.mw_35"
+   ],
+   "flags": [
+    "ymondf:quest.mw_36"
+   ],
+   "phase": 36
+  },
+  {
+   "id": "mw_37",
+   "type": "fetch",
+   "title": "取一份井水样本",
+   "objective": "带一份井水回来，对比谷底的水味。",
+   "requires": [
+    "ymondf:quest.mw_36"
+   ],
+   "flags": [
+    "ymondf:quest.mw_37"
+   ],
+   "phase": 37
+  },
+  {
+   "id": "mw_38",
+   "type": "combat",
+   "title": "清理压过来的气团",
+   "objective": "气团从四面压过来，清出一块空地。",
+   "requires": [
+    "ymondf:quest.mw_37"
+   ],
+   "flags": [
+    "ymondf:quest.mw_38"
+   ],
+   "phase": 38
+  },
+  {
+   "id": "mw_39",
+   "type": "dialogue",
+   "title": "最后一次整备",
+   "objective": "跟夜行者做最后一轮交代，然后进谷底。",
+   "requires": [
+    "ymondf:quest.mw_38"
+   ],
+   "flags": [
+    "ymondf:quest.mw_39"
+   ],
+   "phase": 39
+  },
+  {
+   "id": "mw_40",
+   "type": "combat",
+   "title": "打赢谷底的风",
+   "objective": "无风等在谷底。走进去，把它打散。",
+   "requires": [
+    "ymondf:quest.mw_39"
+   ],
+   "flags": [
+    "ymondf:quest.mw_40"
+   ],
+   "phase": 40
+  }
+ ]
+}

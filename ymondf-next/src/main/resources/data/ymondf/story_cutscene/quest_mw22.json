@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1209,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "唯一活着走出谷底的人是林。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_01"
+  },
+  {
+   "time": 125,
+   "text": "但林没有活下来。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_02"
+  },
+  {
+   "time": 244,
+   "text": "林走出来，是为了把门顶上。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_03"
+  },
+  {
+   "time": 359,
+   "text": "档案员说这不算「出来」。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_04"
+  },
+  {
+   "time": 506,
+   "text": "他说：林是被放出来的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_05"
+  },
+  {
+   "time": 605,
+   "text": "为了完成一件事。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_06"
+  },
+  {
+   "time": 714,
+   "text": "我说什么事。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_07"
+  },
+  {
+   "time": 842,
+   "text": "他说把门关上。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_08"
+  },
+  {
+   "time": 935,
+   "text": "我问关上门之后呢。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_09"
+  },
+  {
+   "time": 1025,
+   "text": "他说：关上门之后，林就不再是林。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw22_10"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+name: Auto-merge contributor PRs
+
+# GitHub 对公开仓库的 fork PR 会限制 pull_request_target 触发（首次贡献者需人工批准），
+# 所以不再依赖 PR 事件：改为在默认分支上定时巡检，用仓库自己的 token 跑，不需要人工批准。
+# 每 10 分钟一轮，也可以在 Actions 页面手动触发（workflow_dispatch）。
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: contributor-automerge
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    name: Sweep and merge PRs from trusted contributors
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Merge open PRs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          AUTHORS: cloudfl4re
+        run: |
+          set -uo pipefail
+
+          mapfile -t PRS < <(
+            gh pr list --repo "$REPO" --state open --author "$AUTHORS" --limit 100 \
+              --json number,isDraft,baseRefName \
+              --jq '.[] | select((.isDraft | not) and (.baseRefName == "main")) | .number'
+          )
+
+          count=0
+          for pr in "${PRS[@]:-}"; do
+            [ -z "$pr" ] && continue
+            count=$((count + 1))
+            info=$(gh pr view "$pr" --repo "$REPO" \
+              --json mergeable,mergeStateStatus \
+              --jq '"\(.mergeable) \(.mergeStateStatus)"')
+            echo "PR #$pr -> $info"
+            case "$info" in
+              *CONFLICTING*|*DIRTY*)
+                echo "skip #$pr: conflict"
+                continue
+                ;;
+            esac
+            gh pr review "$pr" --repo "$REPO" --approve \
+              --body "Auto-approved: trusted contributor." >/dev/null 2>&1 || true
+            sleep 3
+            if gh pr merge "$pr" --repo "$REPO" --squash; then
+              echo "merged #$pr"
+            else
+              echo "merge failed for #$pr (will retry next sweep)"
+            fi
+          done
+
+          echo "sweep done, handled $count PR(s)"

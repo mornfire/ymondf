@@ -1,0 +1,255 @@
+{
+ "schema": 1,
+ "duration": 560,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "camera": [
+  {
+   "time": 0,
+   "position": [
+    0.5,
+    104.0,
+    16.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fov": 70.0,
+   "easing": "ease_in_out",
+   "look_at": [
+    -45.0,
+    135.0,
+    0.0
+   ]
+  },
+  {
+   "time": 80,
+   "position": [
+    2.0,
+    104.5,
+    14.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fov": 68.0,
+   "easing": "ease_in_out",
+   "look_at": [
+    -45.0,
+    135.0,
+    0.0
+   ]
+  },
+  {
+   "time": 140,
+   "position": [
+    4.0,
+    104.5,
+    11.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fov": 66.0,
+   "easing": "ease_in_out",
+   "look_at": [
+    0.5,
+    102.0,
+    0.5
+   ]
+  },
+  {
+   "time": 240,
+   "position": [
+    7.0,
+    104.0,
+    6.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fov": 64.0,
+   "easing": "ease_in_out",
+   "look_at": [
+    0.5,
+    101.5,
+    0.5
+   ]
+  },
+  {
+   "time": 400,
+   "position": [
+    7.0,
+    103.8,
+    -2.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fov": 64.0,
+   "easing": "ease_in_out",
+   "look_at": [
+    0.5,
+    101.5,
+    0.5
+   ]
+  },
+  {
+   "time": 500,
+   "position": [
+    4.0,
+    103.6,
+    -7.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fov": 66.0,
+   "easing": "ease_in_out",
+   "look_at": [
+    0.5,
+    101.5,
+    0.5
+   ]
+  },
+  {
+   "time": 600,
+   "position": [
+    0.5,
+    103.4,
+    -10.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fov": 68.0,
+   "easing": "ease_in_out",
+   "look_at": [
+    0.5,
+    101.5,
+    0.5
+   ]
+  }
+ ],
+ "events": [
+  {
+   "time": 0,
+   "duration": 20,
+   "fade": {
+    "to": 0.12,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "text": {
+    "translate": "ymondf.cutscene.line1"
+   },
+   "duration": 62,
+   "actions": []
+  },
+  {
+   "time": 80,
+   "text": {
+    "translate": "ymondf.cutscene.line2"
+   },
+   "duration": 62,
+   "actions": []
+  },
+  {
+   "time": 120,
+   "text": {
+    "translate": "ymondf.cutscene.line3"
+   },
+   "duration": 62,
+   "actions": []
+  },
+  {
+   "time": 160,
+   "text": {
+    "translate": "ymondf.cutscene.line4"
+   },
+   "duration": 62,
+   "actions": []
+  },
+  {
+   "time": 200,
+   "text": {
+    "translate": "ymondf.cutscene.line5"
+   },
+   "duration": 62,
+   "actions": []
+  },
+  {
+   "time": 240,
+   "duration": 6,
+   "fade": {
+    "to": 0.55,
+    "ticks": 6
+   },
+   "actions": []
+  },
+  {
+   "time": 280,
+   "duration": 40,
+   "fade": {
+    "to": 0.0,
+    "ticks": 40
+   },
+   "actions": []
+  },
+  {
+   "time": 320,
+   "text": {
+    "translate": "ymondf.cutscene.line6"
+   },
+   "duration": 62,
+   "actions": []
+  },
+  {
+   "time": 360,
+   "text": {
+    "translate": "ymondf.cutscene.line7"
+   },
+   "duration": 62,
+   "actions": []
+  },
+  {
+   "time": 400,
+   "duration": 30,
+   "fade": {
+    "to": 0.82,
+    "ticks": 30
+   },
+   "actions": []
+  },
+  {
+   "time": 440,
+   "text": {
+    "translate": "ymondf.cutscene.line8"
+   },
+   "duration": 62,
+   "actions": []
+  },
+  {
+   "time": 480,
+   "text": {
+    "translate": "ymondf.cutscene.line9"
+   },
+   "duration": 62,
+   "actions": []
+  },
+  {
+   "time": 520,
+   "duration": 6,
+   "fade": {
+    "to": 0.0,
+    "ticks": 6
+   },
+   "actions": []
+  }
+ ],
+ "music": "ymondf:avatar_descent"
+}

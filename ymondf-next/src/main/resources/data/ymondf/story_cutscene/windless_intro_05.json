@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3162,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "它先有了颜色，然后才有人形的轮廓。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_01"
+  },
+  {
+   "time": 132,
+   "text": "轮廓是透明的，能透过去看见后面的柱子。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_02"
+  },
+  {
+   "time": 270,
+   "text": "透明的人形不落地，脚离沙面有一指。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_03"
+  },
+  {
+   "time": 418,
+   "text": "它的头慢慢转过来，转向我这边。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_04"
+  },
+  {
+   "time": 546,
+   "text": "没有眼睛，但它看的方向是对的。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_05"
+  },
+  {
+   "time": 713,
+   "text": "我把名字又念了一遍，这一次念得慢。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_06"
+  },
+  {
+   "time": 841,
+   "text": "念到一半，风压把我的声音压回喉咙里。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_07"
+  },
+  {
+   "time": 995,
+   "text": "于是我不念了，改成在心里说。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_08"
+  },
+  {
+   "time": 1114,
+   "text": "它抬起一只手，手的方向指向那面被顶住的门。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_09"
+  },
+  {
+   "time": 1297,
+   "text": "像是示意我过去，又像在告诉我别过去。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_10"
+  },
+  {
+   "time": 1445,
+   "text": "我把刀插进沙里，空着手往前走了一步。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_11"
+  },
+  {
+   "time": 1647,
+   "text": "它没有动。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_12"
+  },
+  {
+   "time": 1756,
+   "text": "我又走了一步，衣角被扯了一下，很轻。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_13"
+  },
+  {
+   "time": 1904,
+   "text": "第三步的时候，脚下的圆开始转，沙往中心流。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_14"
+  },
+  {
+   "time": 2109,
+   "text": "我退回来，沙立刻慢下来，圆的边缘重新变清楚。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_15"
+  },
+  {
+   "time": 2292,
+   "text": "它想让我留在圆里，还是想把圆外面清出来，我不确定。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_16"
+  },
+  {
+   "time": 2510,
+   "text": "石室里的风向标还指着深处，我决定信那根杆子。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_17"
+  },
+  {
+   "time": 2696,
+   "text": "我把定风珠掏出来，握在手里，往第十根柱子走。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_18"
+  },
+  {
+   "time": 2847,
+   "text": "它跟上来，跟在三步之外，不出声。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_19"
+  },
+  {
+   "time": 2991,
+   "text": "走到第十根柱子，我停下来，回头看了它一眼。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_05_20"
+  }
+ ]
+}

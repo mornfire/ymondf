@@ -1,0 +1,60 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "speaker_color": -11513734,
+  "nodes": {
+    "n1": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_feng"},
+      "text": {"text": "……站住。听完了，蜡才封得上。"},
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n2"
+    },
+    "n2": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_feng"},
+      "text": {"text": "上一份没封。"},
+      "voice": "ymondf:tape/zh_cn/tape_05_163",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n3"
+    },
+    "n3": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_feng"},
+      "text": {"text": "封口。做我们这行的，手上没蜡，话就落不到纸上。"},
+      "voice": "ymondf:tape/zh_cn/tape_09_127",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n4"
+    },
+    "n4": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_feng"},
+      "text": {"text": "先别催。我说一段，你们听。"},
+      "voice": "ymondf:tape/zh_cn/tape_09_129",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n5"
+    },
+    "n5": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_feng"},
+      "text": {"text": "哎。我在。"},
+      "voice": "ymondf:tape/zh_cn/tape_12_076",
+      "actions": [],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"},
+      "next": "n6"
+    },
+    "n6": {
+      "speaker": {"translate": "ymondf.tape.speaker.acolyte_feng"},
+      "text": {"text": "……听完了。回执在井底，别弄丢。"},
+      "actions": [{"type": "set_flag", "flag": "ymondf:interlude.stage.feng"}],
+      "options": [],
+      "continue_text": {"translate": "ymondf.dialogue.continue"}
+    }
+  }
+}

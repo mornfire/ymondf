@@ -1,0 +1,52 @@
+{
+ "schema": 3,
+ "duration": 451,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": false,
+ "events": [
+  {
+   "time": 0,
+   "fade": {
+    "to": 0.2,
+    "ticks": 20
+   },
+   "actions": []
+  },
+  {
+   "time": 40,
+   "duration": 107,
+   "text": {
+    "translate": "ymondf.prelude.line.altar.1"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/altar_1"
+  },
+  {
+   "time": 139,
+   "duration": 113,
+   "text": {
+    "translate": "ymondf.prelude.line.altar.2"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/altar_2"
+  },
+  {
+   "time": 267,
+   "duration": 164,
+   "text": {
+    "translate": "ymondf.prelude.line.altar.3"
+   },
+   "actions": [],
+   "voice": "ymondf:voice/altar_3"
+  },
+  {
+   "time": 411,
+   "fade": {
+    "to": 1.0,
+    "ticks": 40
+   },
+   "actions": []
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1500,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "月神倒下后，废墟还在冒烟。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_01"
+  },
+  {
+   "time": 167,
+   "text": "烟是白的，飘得很高，没有味道。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_02"
+  },
+  {
+   "time": 311,
+   "text": "我把刀插回鞘，才发现手一直在抖。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_03"
+  },
+  {
+   "time": 510,
+   "text": "地上散着月亮的碎片，每一片都映着天。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_04"
+  },
+  {
+   "time": 657,
+   "text": "天是蓝的，比我记忆里的任何时候都蓝。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_05"
+  },
+  {
+   "time": 804,
+   "text": "档案员在远处招手，说这一趟的记录要留三份。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_06"
+  },
+  {
+   "time": 967,
+   "text": "我说三份够吗。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_07"
+  },
+  {
+   "time": 1098,
+   "text": "他说不够，但只能写三份。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_08"
+  },
+  {
+   "time": 1204,
+   "text": "我把碎片收起来，留了一块最小的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_09"
+  },
+  {
+   "time": 1326,
+   "text": "那一块握在手心是凉的，凉得很干净。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw01_10"
+  }
+ ]
+}

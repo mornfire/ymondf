@@ -1,0 +1,68 @@
+{
+  "schema": 3,
+  "start": "root",
+  "lock_movement": false,
+  "placement": "bottom",
+  "text_speed": 1,
+  "nodes": {
+    "root": {
+      "text": {
+        "translate": "ymondf.epilogue.line1"
+      },
+      "next": "two",
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "actions": [],
+      "options": []
+    },
+    "two": {
+      "text": {
+        "translate": "ymondf.epilogue.line2"
+      },
+      "next": "three",
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "actions": [],
+      "options": []
+    },
+    "three": {
+      "text": {
+        "translate": "ymondf.epilogue.line3"
+      },
+      "next": "four",
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "actions": [],
+      "options": []
+    },
+    "four": {
+      "text": {
+        "translate": "ymondf.epilogue.line4"
+      },
+      "next": "five",
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "actions": [],
+      "options": []
+    },
+    "five": {
+      "text": {
+        "translate": "ymondf.epilogue.line5"
+      },
+      "actions": [],
+      "options": [],
+      "next": "last_words"
+    },
+    "last_words": {
+      "text": {
+        "translate": "ymondf.moon.relay.last"
+      },
+      "actions": [],
+      "options": []
+    }
+  }
+}

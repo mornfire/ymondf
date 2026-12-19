@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1311,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "水洼的倒影慢了半息。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_01"
+  },
+  {
+   "time": 112,
+   "text": "半息是多少，没人说得准。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_02"
+  },
+  {
+   "time": 243,
+   "text": "但慢就是慢。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_03"
+  },
+  {
+   "time": 378,
+   "text": "我蹲下去，手伸进水里。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_04"
+  },
+  {
+   "time": 487,
+   "text": "水里的手也伸出来，也是慢半息。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_05"
+  },
+  {
+   "time": 647,
+   "text": "不是影子，是另一只。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_06"
+  },
+  {
+   "time": 746,
+   "text": "我缩手，它也缩，慢半息。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_07"
+  },
+  {
+   "time": 887,
+   "text": "老守说这种迟滞是风压造成的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_08"
+  },
+  {
+   "time": 1034,
+   "text": "水被压得很密，光走过去就慢。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_09"
+  },
+  {
+   "time": 1159,
+   "text": "他说：不是有东西在水下。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw18_10"
+  }
+ ]
+}

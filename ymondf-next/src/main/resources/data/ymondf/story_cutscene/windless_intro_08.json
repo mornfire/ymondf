@@ -1,0 +1,129 @@
+{
+ "schema": 3,
+ "duration": 3319,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "透明的人形升起来了。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_01"
+  },
+  {
+   "time": 125,
+   "text": "它升到三丈高，然后散开，散成一片横着走的气。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_02"
+  },
+  {
+   "time": 285,
+   "text": "气贴着地面推，把沙推成一道一道的墙。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_03"
+  },
+  {
+   "time": 468,
+   "text": "我往高处跑，柱子之间的沙墙追上来。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_04"
+  },
+  {
+   "time": 635,
+   "text": "第一道墙撞过来的时候，我没躲开。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_05"
+  },
+  {
+   "time": 770,
+   "text": "不是撞，是压，整个人被按在原地，鞋底在沙上滑。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_06"
+  },
+  {
+   "time": 953,
+   "text": "我抬手挡，手被压下来；我低头，脖子被压得更低。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_07"
+  },
+  {
+   "time": 1126,
+   "text": "定风珠在胸口发烫，热度顶住了一部分重量。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_08"
+  },
+  {
+   "time": 1296,
+   "text": "压了大约十息，沙墙自己散了。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_09"
+  },
+  {
+   "time": 1437,
+   "text": "散的时候风向变了，从正面推变成从侧面推。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_10"
+  },
+  {
+   "time": 1639,
+   "text": "侧推比正推难挡，因为人总会习惯一个方向。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_11"
+  },
+  {
+   "time": 1835,
+   "text": "我把刀拔出来插在沙里，用刀当支点。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_12"
+  },
+  {
+   "time": 2021,
+   "text": "刀被推得弯了，弯得很厉害，但没有断。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_13"
+  },
+  {
+   "time": 2159,
+   "text": "等风小了，我把刀拔出来看，刀身上有细纹。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_14"
+  },
+  {
+   "time": 2323,
+   "text": "这些细纹在光下是蓝色的，像被什么东西描过。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_15"
+  },
+  {
+   "time": 2499,
+   "text": "我把刀收回鞘，没有再看。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_16"
+  },
+  {
+   "time": 2615,
+   "text": "远处那面被顶住的门，被风推开了一条缝。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_17"
+  },
+  {
+   "time": 2772,
+   "text": "缝里有东西在看这边，只有一只眼睛，眼睛是白的。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_18"
+  },
+  {
+   "time": 2955,
+   "text": "然后门又合上了，沙从上面落下来，把缝盖住。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_19"
+  },
+  {
+   "time": 3154,
+   "text": "我站在原地，等到呼吸平稳了，才往前走。",
+   "actions": [],
+   "voice": "ymondf:voice/windless_intro_08_20"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1386,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "风向标是铜的，锈成暗绿色。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_01"
+  },
+  {
+   "time": 125,
+   "text": "轴是坏的，齿轮断了三颗。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_02"
+  },
+  {
+   "time": 247,
+   "text": "但指头一直朝着同一处。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_03"
+  },
+  {
+   "time": 359,
+   "text": "我把它拆下来，指头还朝着那一处。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_04"
+  },
+  {
+   "time": 497,
+   "text": "不是磁力，是重量。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_05"
+  },
+  {
+   "time": 609,
+   "text": "指头比尾巴重一点点，多出来的一点点刚好让指头永远指向下方。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_06"
+  },
+  {
+   "time": 859,
+   "text": "下方，是谷底。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_07"
+  },
+  {
+   "time": 990,
+   "text": "它从来没在指风。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_08"
+  },
+  {
+   "time": 1093,
+   "text": "它一直在指路。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_09"
+  },
+  {
+   "time": 1218,
+   "text": "我把它装回去，指头还是朝着谷底。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw12_10"
+  }
+ ]
+}

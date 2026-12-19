@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1481,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "刀身上的蓝纹是打完风墙之后出现的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_01"
+  },
+  {
+   "time": 144,
+   "text": "很细，只在光下能看见。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_02"
+  },
+  {
+   "time": 275,
+   "text": "我用指腹摸上去，纹路是凸出来的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_03"
+  },
+  {
+   "time": 422,
+   "text": "像有什么东西从刀身上长出来。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_04"
+  },
+  {
+   "time": 553,
+   "text": "老匠人说这是铁和风打架留下的。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_05"
+  },
+  {
+   "time": 697,
+   "text": "他说，刀挡过一次，就带一道。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_06"
+  },
+  {
+   "time": 867,
+   "text": "挡得越多，蓝纹越密。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_07"
+  },
+  {
+   "time": 976,
+   "text": "所以这把刀现在是十四道。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_08"
+  },
+  {
+   "time": 1143,
+   "text": "十四道，和石柱一样多。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_09"
+  },
+  {
+   "time": 1300,
+   "text": "老匠人说：这是它记住你的方式。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw16_10"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema": 3,
+  "start": "n1",
+  "mode": "ambient",
+  "lock_movement": false,
+  "speaker_color": -11513734,
+  "nodes": {
+    "n1": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.11.1"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n2"
+    },
+    "n2": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.acolyte_qi"
+      },
+      "text": {
+        "translate": "ymondf.tape.01.013"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_01_013",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n3"
+    },
+    "n3": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.11.2"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n4"
+    },
+    "n4": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.tape.01.014"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_01_014",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n5"
+    },
+    "n5": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.11.3"
+      },
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n6"
+    },
+    "n6": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.tape.01.015"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_01_015",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n7"
+    },
+    "n7": {
+      "speaker": {
+        "translate": "ymondf.tape.speaker.archivist_young"
+      },
+      "text": {
+        "translate": "ymondf.tape.01.016"
+      },
+      "voice": "ymondf:tape/zh_cn/tape_01_016",
+      "actions": [],
+      "options": [],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      },
+      "next": "n8"
+    },
+    "n8": {
+      "speaker": {
+        "translate": "ymondf.npc.a.name"
+      },
+      "text": {
+        "translate": "ymondf.interlude.11.4"
+      },
+      "actions": [],
+      "options": [
+        {
+          "text": {
+            "translate": "ymondf.interlude.11.option.listen"
+          },
+          "actions": [
+            {
+              "type": "command",
+              "command": "ymondf tape open"
+            }
+          ]
+        },
+        {
+          "text": {
+            "translate": "ymondf.interlude.11.option.close"
+          },
+          "actions": []
+        }
+      ],
+      "continue_text": {
+        "translate": "ymondf.dialogue.continue"
+      }
+    }
+  }
+}

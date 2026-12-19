@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1693,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "夜行者在井边坐着，腿上放着一本湿透的笔记本。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_01"
+  },
+  {
+   "time": 186,
+   "text": "他说他那天晚上看见了一段风。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_02"
+  },
+  {
+   "time": 410,
+   "text": "那段风不吹东西，只吹自己。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_03"
+  },
+  {
+   "time": 551,
+   "text": "他描述得很细：先是细碎，然后连成一片，最后停下来。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_04"
+  },
+  {
+   "time": 785,
+   "text": "停下来的那一息，他说他听见了自己的心跳。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_05"
+  },
+  {
+   "time": 945,
+   "text": "我问他为什么记下来。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_06"
+  },
+  {
+   "time": 1048,
+   "text": "他说如果不记下来，他会以为自己想多了。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_07"
+  },
+  {
+   "time": 1192,
+   "text": "笔记本上的字被水泡糊了，只有一行还能认出来。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_08"
+  },
+  {
+   "time": 1352,
+   "text": "那一行写的是：它停下来，是因为它在听。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_09"
+  },
+  {
+   "time": 1535,
+   "text": "他把笔记本递给我，说这一份你留着。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw03_10"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+  "music/original": {
+    "sounds": [
+      {
+        "name": "ymondf:music/original",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.ymondf.music.original"
+  },
+  "music/shell": {
+    "sounds": [
+      {
+        "name": "ymondf:music/shell",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.ymondf.music.shell"
+  },
+  "ambience/station": {
+    "sounds": [
+      {
+        "name": "ymondf:ambience/station",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.ymondf.ambience.station"
+  },
+  "ambience/passage": {
+    "sounds": [
+      {
+        "name": "ymondf:ambience/passage",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.ymondf.ambience.passage"
+  },
+  "dossier.open": {
+    "sounds": [
+      {
+        "name": "ymondf:dossier/open"
+      }
+    ],
+    "subtitle": "subtitles.ymondf.dossier.open"
+  },
+  "part.pickup": {
+    "sounds": [
+      {
+        "name": "ymondf:part/pickup"
+      }
+    ],
+    "subtitle": "subtitles.ymondf.part.pickup"
+  },
+  "well.resonate": {
+    "sounds": [
+      {
+        "name": "ymondf:well/resonate"
+      }
+    ],
+    "subtitle": "subtitles.ymondf.well.resonate"
+  },
+  "receipt.print": {
+    "sounds": [
+      {
+        "name": "ymondf:receipt/print"
+      }
+    ],
+    "subtitle": "subtitles.ymondf.receipt.print"
+  },
+  "receipt.return": {
+    "sounds": [
+      {
+        "name": "ymondf:receipt/return"
+      }
+    ],
+    "subtitle": "subtitles.ymondf.receipt.return"
+  }
+}

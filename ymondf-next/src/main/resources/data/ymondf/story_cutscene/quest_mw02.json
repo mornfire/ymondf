@@ -1,0 +1,69 @@
+{
+ "schema": 3,
+ "duration": 1630,
+ "lock_movement": true,
+ "letterbox": true,
+ "skippable": true,
+ "events": [
+  {
+   "time": 0,
+   "text": "档案室在第二排书架的后面。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_01"
+  },
+  {
+   "time": 119,
+   "text": "门是木门，推起来有声音，像有人在里面叹气。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_02"
+  },
+  {
+   "time": 273,
+   "text": "档案员坐在桌后，桌上摆着三张空白的纸。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_03"
+  },
+  {
+   "time": 443,
+   "text": "他把笔递给我，说第一份写过程，第二份写代价，第三份写剩下的问题。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_04"
+  },
+  {
+   "time": 706,
+   "text": "过程我想了很久，写到一半才发现不知道从哪写起。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_05"
+  },
+  {
+   "time": 869,
+   "text": "代价那一栏，我写了一行就停下。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_06"
+  },
+  {
+   "time": 997,
+   "text": "剩下的问题最长，写满了整张纸。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_07"
+  },
+  {
+   "time": 1132,
+   "text": "他看完之后点了头，说第三份最重要。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_08"
+  },
+  {
+   "time": 1321,
+   "text": "他把三份纸锁进抽屉，钥匙放进口袋。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_09"
+  },
+  {
+   "time": 1481,
+   "text": "他说，如果有人来问，你会怎么答。",
+   "actions": [],
+   "voice": "ymondf:voice/quest_mw02_10"
+  }
+ ]
+}
